@@ -73,7 +73,7 @@
     
   </div>
 
-<a href="/writing/" class="back-link">🡨 Back</a>
+<a href="/writing/" class="back-link">🌀 Back</a>
   </aside>
   <div class="project-content">
     <p><em>I’ve been trying to write this debrief of my experience at Quicksand Design Studio for a good five or six months. It’s been a grueling process to both reflect and recall while actively seeking new employment and to “reinvent” myself. However it has undeniably helped me gain clarity on my current shortcomings (which has only fueled my impatience) and put a few things in perspective. I am aware this is a somewhat generic and cryptic start but I hope you can find some value for yourself in this blog-diary-debrief of a document.</em></p>
@@ -1086,20 +1086,6 @@ function updateConnections() {
         a.addEventListener('click', () => overlay.classList.remove('open'));
       });
     }
-
-    // ============================================
-    // COPY EMAIL
-    // ============================================
-    document.querySelectorAll('a[href="mailto:hugopilate@gmail.com"]').forEach(link => {
-      link.addEventListener('click', (e) => {
-        e.preventDefault();
-        navigator.clipboard.writeText('hugopilate@gmail.com').then(() => {
-          const original = link.textContent;
-          link.textContent = 'Copied!';
-          setTimeout(() => { link.textContent = original; }, 2000);
-        });
-      });
-    });
 
     // ============================================
     // EXTERNAL LINKS

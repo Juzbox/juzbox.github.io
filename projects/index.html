@@ -284,6 +284,7 @@
 </div>
 
 <script>
+(function () {
   // ============================================
   // TAG FILTERING: two groups (methods / themes). Pick at most one in each; a project must match every pick.
   // Each pill shows how many projects you would get if you chose it (given the other group's pick).
@@ -416,6 +417,8 @@ document.querySelectorAll('.project-card img').forEach((img, i) => {
   });
 });
 
+
+})();
 </script>
   </div>
 
@@ -1239,20 +1242,6 @@ function updateConnections() {
         a.addEventListener('click', () => overlay.classList.remove('open'));
       });
     }
-
-    // ============================================
-    // COPY EMAIL
-    // ============================================
-    document.querySelectorAll('a[href="mailto:hugopilate@gmail.com"]').forEach(link => {
-      link.addEventListener('click', (e) => {
-        e.preventDefault();
-        navigator.clipboard.writeText('hugopilate@gmail.com').then(() => {
-          const original = link.textContent;
-          link.textContent = 'Copied!';
-          setTimeout(() => { link.textContent = original; }, 2000);
-        });
-      });
-    });
 
     // ============================================
     // EXTERNAL LINKS

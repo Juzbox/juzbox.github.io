@@ -73,7 +73,7 @@
     
   </div>
 
-<a href="/writing/" class="back-link">🡨 Back</a>
+<a href="/writing/" class="back-link">🌀 Back</a>
   </aside>
   <div class="project-content">
     <p>Design sprints are a lot like particle accelerators. You get a handful of interesting profiles in a room, throw in some trends or insights from your research, and hope to get your mind blown. Or at least that is the intent. However as many might recognize, the process is often closer to an arduous hurdling race than a frictionless whooshing of subatomic particles.</p>
@@ -1050,20 +1050,6 @@ function updateConnections() {
         a.addEventListener('click', () => overlay.classList.remove('open'));
       });
     }
-
-    // ============================================
-    // COPY EMAIL
-    // ============================================
-    document.querySelectorAll('a[href="mailto:hugopilate@gmail.com"]').forEach(link => {
-      link.addEventListener('click', (e) => {
-        e.preventDefault();
-        navigator.clipboard.writeText('hugopilate@gmail.com').then(() => {
-          const original = link.textContent;
-          link.textContent = 'Copied!';
-          setTimeout(() => { link.textContent = original; }, 2000);
-        });
-      });
-    });
 
     // ============================================
     // EXTERNAL LINKS

@@ -95,7 +95,7 @@
 
     
     <div class="meta-divider"></div>
-    <div>🡨<a href="/projects/" class="back-link">Back</a></div>
+    <div>🌀 <a href="/projects/" class="back-link">Back</a></div>
   
 
   </aside>
@@ -939,20 +939,6 @@ function updateConnections() {
         a.addEventListener('click', () => overlay.classList.remove('open'));
       });
     }
-
-    // ============================================
-    // COPY EMAIL
-    // ============================================
-    document.querySelectorAll('a[href="mailto:hugopilate@gmail.com"]').forEach(link => {
-      link.addEventListener('click', (e) => {
-        e.preventDefault();
-        navigator.clipboard.writeText('hugopilate@gmail.com').then(() => {
-          const original = link.textContent;
-          link.textContent = 'Copied!';
-          setTimeout(() => { link.textContent = original; }, 2000);
-        });
-      });
-    });
 
     // ============================================
     // EXTERNAL LINKS

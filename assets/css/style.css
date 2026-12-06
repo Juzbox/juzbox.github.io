@@ -2303,3 +2303,58 @@ nav a, #mobile-nav-overlay a { text-transform: uppercase; }
   .project-grid { margin-top: 12rem; }
   .tag-groups.open ~ * { }
 }
+
+/* titles: never break inside a word (breaks only at spaces and hyphens) */
+h1, h2, h3, .list-title, .project-card-info h2, .writing-title, .cluster-label-title {
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: manual;
+}
+/* phones: size the title so the longest word (13 characters in monospace) always fits the width */
+@media (max-width: 600px) {
+  :root { --font-size-h1: min(3em, calc((100vw - 2rem) / 8.4)); }
+  .project-card-info h2 { font-size: min(1.4em, calc((100vw - 4rem) / 8.4)); }
+}
+
+
+/* project pages: ## headings in capitals */
+.project-content h2 { text-transform: uppercase; }
+
+/* teaching page on mobile: whole panel is tappable and shows a faded preview of what is inside */
+@media (max-width: 1200px) {
+  .col { flex: 0 0 auto; cursor: pointer; }
+  .col.open { cursor: default; }
+  .col-toggle { position: relative; box-shadow: none; }
+  .col-toggle::after {
+    content: '+'; position: absolute; right: 1.5rem; top: 50%; transform: translateY(-50%);
+    font-family: var(--font-heading); font-size: 1.4em;
+  }
+  .col.open .col-toggle { cursor: pointer; }
+  .col.open .col-toggle::after { content: '\2212'; }
+  .col-content.collapsed {
+    display: block; max-height: 7.5rem; overflow: hidden; padding-top: 0; padding-bottom: 0; pointer-events: none;
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 0%, transparent 100%);
+    opacity: 0.75;
+  }
+  .col-content.collapsed img, .col-content.collapsed video, .col-content.collapsed hr { display: none; }
+}
+
+/* teaching page on mobile: panels keep their full height, and the preview fills it */
+@media (max-width: 1200px) {
+  .col { flex: 1 1 0; display: flex; flex-direction: column; }
+  .col-content.collapsed {
+    flex: 1 1 0;
+    min-height: 0;
+    max-height: none;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(180deg, #000 0%, transparent 100%);
+    mask-image: linear-gradient(180deg, #000 0%, transparent 100%);
+  }
+}
+
+/* teaching page on mobile: bring back the shadow above each title bar, and no green showing around the panels */
+@media (max-width: 1200px) {
+  .col-toggle { box-shadow: 0 -6px 12px rgba(0, 0, 0, 0.1); }
+  body:has(.three-col-wrapper) { background: linear-gradient(180deg, var(--color-col-1) 50%, var(--color-col-3) 50%); }
+}

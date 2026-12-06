@@ -73,7 +73,7 @@
     
   </div>
 
-<a href="/writing/" class="back-link">🡨 Back</a>
+<a href="/writing/" class="back-link">🌀 Back</a>
   </aside>
   <div class="project-content">
     <p><em>The following text is a compilation of passages found on the archival website</em> <a href="http://whatamess.city"><em><strong>whatamess.city</strong></em></a><em>and the result of our latest collaboration between</em> <a href="https://pedrogilfarias.com/"><em><strong>Pedro Gil Farias</strong></em></a><em>and I. The archive and associated instalation were first developed during the</em> <a href="https://v2.nl/lab/realities-in-transition-open-call-for-xr-artistic-projects"><em><strong>Realities in Transition residency hosted by V2_Lab for Unstable Media</strong></em></a><em>.</em></p>
@@ -955,20 +955,6 @@ function updateConnections() {
         a.addEventListener('click', () => overlay.classList.remove('open'));
       });
     }
-
-    // ============================================
-    // COPY EMAIL
-    // ============================================
-    document.querySelectorAll('a[href="mailto:hugopilate@gmail.com"]').forEach(link => {
-      link.addEventListener('click', (e) => {
-        e.preventDefault();
-        navigator.clipboard.writeText('hugopilate@gmail.com').then(() => {
-          const original = link.textContent;
-          link.textContent = 'Copied!';
-          setTimeout(() => { link.textContent = original; }, 2000);
-        });
-      });
-    });
 
     // ============================================
     // EXTERNAL LINKS
