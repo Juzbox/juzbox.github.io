@@ -12,12 +12,13 @@ layout: layouts/home.njk
 & DIGITAL ARTIST</h1>
 
 <div class="home-intro">
-<p>I'm interested in the digital systems that shape everyday life, from city models to platforms to the apps we depend on, and in who gets a say in how they're built.</p>
+<p>How do digital systems shape everyday (urban) life and what imaginaries do they help normalize?</p>
 <div class="meta-divider"></div>
-<p> Trained in UX and user research, and drawn to participatory and speculative design, I work with communities, organizations and institutions to open those systems up: researching what people actually need, prototyping alternatives together, and making room for futures that are more caring, plural and shared.</p>
+<p>For the past ten years I have been exploring these questions through <a href="/projects/counter-twinning-in-gothenburg/">digital twins</a>, <a href="/projects/lagares-do-alvara/">game environments</a>, and other <a href="/projects/algoethiques/">digital services</a>, probing who gets a say in how they're built.</p>
+<div class="meta-divider"></div>
+<p>Trained in UX and user research, and drawn to participatory and speculative design, I work with communities, organizations and institutions to open those systems up: researching what people actually need, prototyping alternatives together, and making room for futures that are more caring, plural and shared.</p>
 <div class="meta-divider"></div>
 <p>For over ten years, in India, the US, Sweden, France and the Netherlands, this has meant <a href="/projects/?tag=designresearch">design research and consulting</a>, <a href="/projects/?tag=gamingculture">artistic production</a> and <a href="/teaching/">teaching</a>.</p>
-
 </div>
 
 <p></p>

@@ -40,13 +40,23 @@ function initTeachingCols() {
       heading.style.display = isMobile ? 'none' : ''; // ← restore on desktop
     }
 
+    const col = newBtn.closest('.col');
     if (isMobile) {
-      content.classList.add('collapsed');
-      newBtn.addEventListener('click', () => {
-        content.classList.toggle('collapsed');
-      });
+      if (!content.dataset.init) { content.classList.add('collapsed'); content.dataset.init = '1'; }
+      // the whole coloured panel opens it; once open, only the title bar closes it (so text and links stay usable)
+      col.onclick = (e) => {
+        if (e.target.closest('a')) return;
+        const isCollapsed = content.classList.contains('collapsed');
+        if (isCollapsed || e.target.closest('.col-toggle')) {
+          content.classList.toggle('collapsed');
+          col.classList.toggle('open', !content.classList.contains('collapsed'));
+        }
+      };
     } else {
+      col.onclick = null;
+      col.classList.remove('open');
       content.classList.remove('collapsed');
+      delete content.dataset.init;
     }
   });
 }

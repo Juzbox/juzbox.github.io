@@ -294,7 +294,7 @@ eleventyConfig.addTransform("collaborator-links", function(content, outputPath) 
 
   eleventyConfig.addCollection("writing", function(collectionApi) {
     return collectionApi.getFilteredByTag("writing")
-      .sort((a, b) => parseInt(b.data.year) - parseInt(a.data.year));
+      .sort((a, b) => (parseInt(b.data.year) - parseInt(a.data.year)) || (parseInt(b.data.order) - parseInt(a.data.order)));
   });
 
   // ============================================
