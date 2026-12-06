@@ -62,26 +62,58 @@
   <div class="content-wrapper">
     <div class="list-header">
   <h1 class="list-title">PROJECTS</h1>
-  <div class="tab-labels" id="tab-labels">
-    <button class="tag-btn active" data-tag="all">All</button>
+  <button class="tag-toggle" id="tag-toggle" type="button" aria-expanded="false">FILTERS <span class="tag-toggle-count" id="tag-toggle-count"></span></button>
+  <div class="tag-groups" id="tag-groups">
+    <div class="tag-group">
+      <span class="tag-group-label">METHODS</span>
+      <div class="tab-labels" id="group-methods"></div>
+    </div>
+    <div class="tag-group">
+      <span class="tag-group-label">THEMES</span>
+      <div class="tab-labels" id="group-themes"></div>
+    </div>
   </div>
 </div>
 
 <div class="project-grid" id="project-grid">
   
-  <div class="project-card" data-tags="projects,spotlight,designresearch,uxdesign">
+  <div class="project-card" data-tags="projects,designresearch,uxdesign,spotlight,digitalinfrastructures">
    <a href="/projects/algoethiques/">
-  <img src="/assets/img/LogoCover.png" alt="DOSSIERS CIBLES" class="project-card-img" />
+  <img src="/assets/img/dossiercible.png" alt="DOSSIERS CIBLES" class="project-card-img" />
 </a>
     <div class="project-card-info">
       <a href="/projects/algoethiques/"><h2>DOSSIERS CIBLES</h2></a>
       <span class="year">2026</span>
       <br></br>
-      <p>A short playable experience designed to highlight biases found in algorithms used by the French government to detect social welfare fraud.</p>
+      <p>A playable experience designed to highlight biases found in algorithms used by the French government to detect social welfare fraud.</p>
     </div>
   </div>
   
-  <div class="project-card" data-tags="projects,designresearch,participatorydesign,gamingculture,urbanfutures,spotlight">
+  <div class="project-card" data-tags="projects,designresearch,uxdesign">
+   <a href="/projects/vision-mediation-simulator/">
+  <img src="/assets/img/Simulator_mockupmain.png" alt="STANDPOINT CONFRONTATION SANDBOX" class="project-card-img" />
+</a>
+    <div class="project-card-info">
+      <a href="/projects/vision-mediation-simulator/"><h2>STANDPOINT CONFRONTATION SANDBOX</h2></a>
+      <span class="year">2026</span>
+      <br></br>
+      <p>A tool for facilitating and mapping dialogue across complementary perspectives and visions.</p>
+    </div>
+  </div>
+  
+  <div class="project-card" data-tags="projects,spotlight,urbanfutures,worldbuilding,participatorydesign,gamingculture">
+   <a href="/projects/bdt/">
+  <img src="/assets/img/CarreClay.gif" alt="BANLIEUE DU TURFU" class="project-card-img" />
+</a>
+    <div class="project-card-info">
+      <a href="/projects/bdt/"><h2>BANLIEUE DU TURFU</h2></a>
+      <span class="year">2025</span>
+      <br></br>
+      <p>A four-year collaboration with <a href="https://www.linkedin.com/in/makanfofana/" target="_blank" rel="noopener noreferrer">Makan Fofana</a> prefiguring hopeful futures unique to the banlieues of France and Europe through video games, film, workshops and installations.</p>
+    </div>
+  </div>
+  
+  <div class="project-card" data-tags="projects,designresearch,participatorydesign,gamingculture,urbanfutures,creativecoding,digitalinfrastructures,opensource">
    <a href="/projects/counter-twinning-in-gothenburg/">
   <img src="/assets/img/T1_demo.gif" alt="COUNTER-TWINNING IN GOTHENBURG" class="project-card-img" />
 </a>
@@ -89,11 +121,11 @@
       <a href="/projects/counter-twinning-in-gothenburg/"><h2>COUNTER-TWINNING IN GOTHENBURG</h2></a>
       <span class="year">2025</span>
       <br></br>
-      <p>Interactive prototypes used to document and investigate the city&#39;s push back against the Gazaplatsen encampment.</p>
+      <p>A series of three prototypes exploring the integration of contestatory voices in urban digital twinning practices.</p>
     </div>
   </div>
   
-  <div class="project-card" data-tags="projects,spotlight,participatorydesign,worldbuilding,gamingculture">
+  <div class="project-card" data-tags="projects,participatorydesign,worldbuilding,gamingculture,urbanfutures,opensource">
    <a href="/projects/turfuplaybook/">
   <img src="/assets/img/IMG_6480 (1).jpg" alt="THE TURFU PLAYBOOK" class="project-card-img" />
 </a>
@@ -101,11 +133,23 @@
       <a href="/projects/turfuplaybook/"><h2>THE TURFU PLAYBOOK</h2></a>
       <span class="year">2025</span>
       <br></br>
-      <p>A playbook for embracing diversity in worldbuilding.</p>
+      <p>A playbook for designed to help youth educators include worldbuilding and other future literacy building capabilities in their programs.</p>
     </div>
   </div>
   
-  <div class="project-card" data-tags="projects,spotlight,designresearch,participatorydesign,urbanfutures">
+  <div class="project-card" data-tags="projects,urbanfutures,gamingculture,spotlight,worldbuilding,creativecoding">
+   <a href="/projects/lagares-do-alvara/">
+  <img src="/assets/img/LagaresdoAlvara_3.png" alt="LAGARES DO ALVARÁ" class="project-card-img" />
+</a>
+    <div class="project-card-info">
+      <a href="/projects/lagares-do-alvara/"><h2>LAGARES DO ALVARÁ</h2></a>
+      <span class="year">2024</span>
+      <br></br>
+      <p>A virtual built inside Fortnite that invites visitors to imagine urban futures that center care, self-organizing, and circular practices in Mouraria, Lisbon.</p>
+    </div>
+  </div>
+  
+  <div class="project-card" data-tags="projects,designresearch,participatorydesign,urbanfutures,spotlight">
    <a href="/projects/local-food/">
   <img src="/assets/img/IMG_6825.jpg" alt="STRENGTHENING LOCAL FOOD SYSTEMS" class="project-card-img" />
 </a>
@@ -113,11 +157,11 @@
       <a href="/projects/local-food/"><h2>STRENGTHENING LOCAL FOOD SYSTEMS</h2></a>
       <span class="year">2024</span>
       <br></br>
-      <p>A workshop designed to consolidate relations between stakeholders of the Gothenburg  food ecosystem.</p>
+      <p>A workshop designed to consolidate concerns and demands from stakeholders of the Gothenburg food ecosystem.</p>
     </div>
   </div>
   
-  <div class="project-card" data-tags="projects,designresearch,gamingculture,urbanfutures,worldbuilding">
+  <div class="project-card" data-tags="projects,designresearch,gamingculture,urbanfutures,worldbuilding,creativecoding">
    <a href="/projects/whatevercomesnext/">
   <img src="/assets/img/_DSC0973.jpg" alt="WHATEVER COMES NEXT" class="project-card-img" />
 </a>
@@ -129,7 +173,7 @@
     </div>
   </div>
   
-  <div class="project-card" data-tags="projects,spotlight,designresearch,gamingculture,urbanfutures">
+  <div class="project-card" data-tags="projects,designresearch,gamingculture,urbanfutures,spotlight">
    <a href="/projects/CDV/">
   <img src="/assets/img/CDI_Preview003.gif" alt="LA CITÉ DE L’IMAGE ET DU VIVANT" class="project-card-img" />
 </a>
@@ -141,7 +185,19 @@
     </div>
   </div>
   
-  <div class="project-card" data-tags="projects,spotlight,designresearch,urbanfutures,uxdesign">
+  <div class="project-card" data-tags="projects,participatorydesign,urbanfutures,worldbuilding,spotlight,digitalinfrastructures">
+   <a href="/projects/convivialcity/">
+  <img src="/assets/img/team001.gif" alt="CONVIVIAL URBAN FUTURES" class="project-card-img" />
+</a>
+    <div class="project-card-info">
+      <a href="/projects/convivialcity/"><h2>CONVIVIAL URBAN FUTURES</h2></a>
+      <span class="year">2022</span>
+      <br></br>
+      <p>A workshop on the future of Eindhoven&#39;s Gasfabriek facilitated through the use of virtual collaging tools.</p>
+    </div>
+  </div>
+  
+  <div class="project-card" data-tags="projects,designresearch,uxdesign">
    <a href="/projects/ikwoon/">
   <img src="/assets/img/phone_mockup_5.jpg" alt="IKWOON" class="project-card-img" />
 </a>
@@ -153,27 +209,75 @@
     </div>
   </div>
   
-  <div class="project-card" data-tags="projects,spotlight,participatorydesign,urbanfutures,worldbuilding">
-   <a href="/projects/convivialcity/">
-  <img src="/assets/img/team001.gif" alt="CONVIVIAL URBAN FUTURES" class="project-card-img" />
+  <div class="project-card" data-tags="projects,participatorydesign,urbanfutures">
+   <a href="/projects/rotterdam-mobility/">
+  <img src="/assets/img/cargo_rotterdam_1.jpg" alt="ROTTERDAM MOBILITY INTERVENTION STRATEGY" class="project-card-img" />
 </a>
     <div class="project-card-info">
-      <a href="/projects/convivialcity/"><h2>CONVIVIAL URBAN FUTURES</h2></a>
-      <span class="year">2021</span>
+      <a href="/projects/rotterdam-mobility/"><h2>ROTTERDAM MOBILITY INTERVENTION STRATEGY</h2></a>
+      <span class="year">2022</span>
       <br></br>
-      <p>A workshop on the future of Eindhoven&#39;s Gasfabriek facilitated through the use of virtual collaging tools.</p>
+      <p>A creative workshop in Miro that helped the Municipality of Rotterdam move from repeating street interventions to a more experimental, participatory approach to mobility.</p>
     </div>
   </div>
   
-  <div class="project-card" data-tags="projects,designresearch">
-   <a href="/projects/s10/">
-  <img src="/assets/img/04_solar.gif" alt="LIFE WITH LIMITED ENERGY" class="project-card-img" />
+  <div class="project-card" data-tags="projects,worldbuilding">
+   <a href="/projects/pijoon/">
+  <img src="/assets/img/PijoonCover.png" alt="PIJOON" class="project-card-img" />
 </a>
     <div class="project-card-info">
-      <a href="/projects/s10/"><h2>LIFE WITH LIMITED ENERGY</h2></a>
-      <span class="year">2018</span>
+      <a href="/projects/pijoon/"><h2>PIJOON</h2></a>
+      <span class="year">2019</span>
       <br></br>
-      <p>An investigation into the use and aspirations surrounding portable solar-products.</p>
+      <p>A neighborhood health-monitoring pigeon, imagined to find new metaphors for mass surveillance, precision healthcare and IoT.</p>
+    </div>
+  </div>
+  
+  <div class="project-card" data-tags="projects,digitalfabrication,opensource">
+   <a href="/projects/felix/">
+  <img src="/assets/img/tumblr_inline_nlnqj0HdHF1r52xju_500.jpg" alt="FELIX" class="project-card-img" />
+</a>
+    <div class="project-card-info">
+      <a href="/projects/felix/"><h2>FELIX</h2></a>
+      <span class="year">2016</span>
+      <br></br>
+      <p>A repair-friendly umbrella designed for ease of disassembly and reassembly.</p>
+    </div>
+  </div>
+  
+  <div class="project-card" data-tags="projects,participatorydesign">
+   <a href="/projects/sensorial-prosthetics/">
+  <img src="/assets/img/sp_cover.jpg" alt="SENSORIAL PROSTHETICS" class="project-card-img" />
+</a>
+    <div class="project-card-info">
+      <a href="/projects/sensorial-prosthetics/"><h2>SENSORIAL PROSTHETICS</h2></a>
+      <span class="year">2016</span>
+      <br></br>
+      <p>A workshop creating a surreal safe space to experiment with the threshold of the skin through imaginary prosthetics.</p>
+    </div>
+  </div>
+  
+  <div class="project-card" data-tags="projects,digitalfabrication,opensource">
+   <a href="/projects/t-joinery/">
+  <img src="/assets/img/13_socks-scaled.jpg" alt="[ T ] JOINERY" class="project-card-img" />
+</a>
+    <div class="project-card-info">
+      <a href="/projects/t-joinery/"><h2>[ T ] JOINERY</h2></a>
+      <span class="year">2016</span>
+      <br></br>
+      <p>An open-source, 3D-printable joinery system that encourages improvisational forms of making.</p>
+    </div>
+  </div>
+  
+  <div class="project-card" data-tags="projects,designresearch,opensource">
+   <a href="/projects/diy-stool/">
+  <img src="/assets/img/stool_cover.jpg" alt="DIY STOOL" class="project-card-img" />
+</a>
+    <div class="project-card-info">
+      <a href="/projects/diy-stool/"><h2>DIY STOOL</h2></a>
+      <span class="year">2014</span>
+      <br></br>
+      <p>A modular stool design, joined with rope instead of hardware or glue, designed and built with the DIY club at Art Center College of Design.</p>
     </div>
   </div>
   
@@ -181,62 +285,76 @@
 
 <script>
   // ============================================
-  // TAG FILTERING
+  // TAG FILTERING: two groups (methods / themes). Pick at most one in each; a project must match every pick.
+  // Each pill shows how many projects you would get if you chose it (given the other group's pick).
   // ============================================
-  const skipTags = ['projects', 'work', 'selected', 'spotlight'];
-  const cards = document.querySelectorAll('.project-card');
-  const labelsContainer = document.getElementById('tab-labels');
+  const METHODS = [
+    ['designresearch', 'DESIGN RESEARCH'], ['uxdesign', 'UX DESIGN'], ['worldbuilding', 'WORLDBUILDING'],
+    ['participatorydesign', 'PARTICIPATORY DESIGN'], ['digitalfabrication', 'DIGITAL FABRICATION'],
+    ['creativecoding', 'CREATIVE CODING']
+  ];
+  const THEMES = [
+    ['urbanfutures', 'URBAN FUTURES'], ['gamingculture', 'GAMING CULTURE'],
+    ['digitalinfrastructures', 'DIGITAL INFRASTRUCTURES'], ['opensource', 'OPEN SOURCE']
+  ];
+  const cards = Array.from(document.querySelectorAll('.project-card'));
+  const cardTags = cards.map(c => c.dataset.tags.split(',').map(t => t.trim()));
+  const sel = { methods: null, themes: null };
+  const buttons = [];
 
-  const allTags = new Set();
-  cards.forEach(card => {
-    card.dataset.tags.split(',').forEach(tag => {
-      if (!skipTags.includes(tag.trim())) allTags.add(tag.trim());
-    });
-  });
-
-  allTags.forEach(tag => {
-    const btn = document.createElement('button');
-    btn.className = 'tag-btn';
-    btn.dataset.tag = tag;
-    
- const tagFormatMap = {
-      'gamingculture': 'GAMING CULTURE',
-      'uxdesign': 'UX DESIGN',
-      'designresearch': 'DESIGN RESEARCH',
-      'urbanfutures': 'URBAN FUTURES',
-      'worldbuilding': 'WORLDBUILDING',
-      'participatorydesign': 'PARTICIPATORY DESIGN',
-    };
-    btn.textContent = tagFormatMap[tag] || tag.toUpperCase();
-    
-    labelsContainer.appendChild(btn);
-  });
-
-  document.querySelectorAll('.tag-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.tag-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const tag = btn.dataset.tag;
-      cards.forEach(card => {
-        const tags = card.dataset.tags.split(',').map(t => t.trim());
-        card.style.display = (tag === 'all' || tags.includes(tag)) ? 'flex' : 'none';
+  function build(list, group, containerId) {
+    const box = document.getElementById(containerId);
+    list.forEach(([tag, label]) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'tag-btn';
+      btn.dataset.tag = tag; btn.dataset.group = group;
+      btn.innerHTML = label + ' <span class="tag-count"></span>';
+      btn.addEventListener('click', () => {
+        sel[group] = (sel[group] === tag) ? null : tag;
+        render();
       });
+      box.appendChild(btn); buttons.push(btn);
     });
-  });
-
-  const params = new URLSearchParams(window.location.search);
-  const preselected = params.get('tag');
-  if (preselected) {
-    cards.forEach(card => {
-      const tags = card.dataset.tags.split(',').map(t => t.trim());
-      card.style.display = tags.includes(preselected) ? 'flex' : 'none';
-    });
-    setTimeout(() => {
-      document.querySelectorAll('.tag-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.tag === preselected);
-      });
-    }, 0);
   }
+  build(METHODS, 'methods', 'group-methods');
+  build(THEMES, 'themes', 'group-themes');
+  const toggle = document.getElementById('tag-toggle'), groupsEl = document.getElementById('tag-groups');
+  toggle.addEventListener('click', () => {
+    const open = groupsEl.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+
+  function matches(i, m, th) {
+    const tags = cardTags[i];
+    return (!m || tags.includes(m)) && (!th || tags.includes(th));
+  }
+  function render() {
+    let shown = 0;
+    cards.forEach((card, i) => {
+      const ok = matches(i, sel.methods, sel.themes);
+      card.style.display = ok ? 'flex' : 'none';
+      if (ok) shown++;
+    });
+    buttons.forEach(btn => {
+      const g = btn.dataset.group, tag = btn.dataset.tag;
+      const m = g === 'methods' ? tag : sel.methods, th = g === 'themes' ? tag : sel.themes;
+      let n = 0; cards.forEach((c, i) => { if (matches(i, m, th)) n++; });
+      btn.querySelector('.tag-count').textContent = n;
+      btn.classList.toggle('active', sel[g] === tag);
+      btn.classList.toggle('empty', n === 0 && sel[g] !== tag);
+      btn.disabled = (n === 0 && sel[g] !== tag);
+    });
+    const n = (sel.methods ? 1 : 0) + (sel.themes ? 1 : 0);
+    document.getElementById('tag-toggle-count').textContent = n ? '(' + n + ')' : '';
+  }
+
+  const preselected = new URLSearchParams(window.location.search).get('tag');
+  if (preselected) {
+    if (METHODS.some(([t]) => t === preselected)) sel.methods = preselected;
+    else if (THEMES.some(([t]) => t === preselected)) sel.themes = preselected;
+  }
+  render();
 
   // ============================================
   // BLOB SHAPES
@@ -800,7 +918,7 @@ document.querySelectorAll('.project-card img').forEach((img, i) => {
             node.circle.setAttribute('fill', accentColor);
             node.circle.setAttribute('r', '10');
             node.text.setAttribute('fill', accentColor);
-            node.text.setAttribute('font-weight', '500');
+            node.text.setAttribute('font-weight', '500'); node.text.setAttribute('font-family', "'Necto Mono', monospace");
           });
         });
 
@@ -818,7 +936,7 @@ document.querySelectorAll('.project-card img').forEach((img, i) => {
             node.circle.setAttribute('fill', defaultCircle);
             node.circle.setAttribute('r', '8');
             node.text.setAttribute('fill', defaultText);
-            node.text.removeAttribute('font-weight');
+            node.text.removeAttribute('font-weight'); node.text.setAttribute('font-family', 'var(--font-body)');
           });
         });
       });
@@ -835,7 +953,7 @@ document.querySelectorAll('.project-card img').forEach((img, i) => {
           node.circle.setAttribute('fill', accentColor);
           node.circle.setAttribute('r', '10');
           node.text.setAttribute('fill', accentColor);
-          node.text.setAttribute('font-weight', '500');
+          node.text.setAttribute('font-weight', '500'); node.text.setAttribute('font-family', "'Necto Mono', monospace");
           node.pill.setAttribute('opacity', '1');
         }
 
@@ -849,7 +967,7 @@ document.querySelectorAll('.project-card img').forEach((img, i) => {
           node.circle.setAttribute('fill', defaultCircle);
           node.circle.setAttribute('r', '8');
           node.text.setAttribute('fill', defaultText);
-          node.text.removeAttribute('font-weight');
+          node.text.removeAttribute('font-weight'); node.text.setAttribute('font-family', 'var(--font-body)');
            node.pill.setAttribute('opacity', '0');
 
 
@@ -1079,14 +1197,22 @@ function updateConnections() {
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.getElementById('lightbox-img');
 
-    document.querySelectorAll('img:not(.floating-img):not(.project-card-img):not(.writing-image img):not(.carousel-img):not(.cluster-img)').forEach(img => {
-      img.style.cursor = 'zoom-in';
-      img.addEventListener('click', () => {
-        lightboxImg.src = img.src;
-        lightboxImg.alt = img.alt;
-        lightbox.style.display = 'flex';
-        document.body.classList.add('lightbox-open');
-      });
+    // One delegated handler: every image on the page zooms, including images inside layout blocks
+    // (carousel, pair, row, side, carousels) and slideshow slides. The exclusions are the home/list images.
+    const NO_ZOOM = '.floating-img, .project-card-img, .carousel-img, .cluster-img, .writing-image img, #lightbox-img';
+    let touchMoved = false;
+    document.addEventListener('touchstart', () => { touchMoved = false; }, { passive: true });
+    document.addEventListener('touchmove', () => { touchMoved = true; }, { passive: true });
+    document.querySelectorAll('img').forEach(img => {
+      if (!img.matches(NO_ZOOM)) img.style.cursor = 'zoom-in';
+    });
+    document.addEventListener('click', (e) => {
+      const img = e.target.closest && e.target.closest('img');
+      if (!img || img.matches(NO_ZOOM) || img.closest('a') || touchMoved) return;
+      lightboxImg.src = img.currentSrc || img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.style.display = 'flex';
+      document.body.classList.add('lightbox-open');
     });
 
     lightbox.addEventListener('click', () => {

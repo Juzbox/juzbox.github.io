@@ -580,7 +580,7 @@
             node.circle.setAttribute('fill', accentColor);
             node.circle.setAttribute('r', '10');
             node.text.setAttribute('fill', accentColor);
-            node.text.setAttribute('font-weight', '500');
+            node.text.setAttribute('font-weight', '500'); node.text.setAttribute('font-family', "'Necto Mono', monospace");
           });
         });
 
@@ -598,7 +598,7 @@
             node.circle.setAttribute('fill', defaultCircle);
             node.circle.setAttribute('r', '8');
             node.text.setAttribute('fill', defaultText);
-            node.text.removeAttribute('font-weight');
+            node.text.removeAttribute('font-weight'); node.text.setAttribute('font-family', 'var(--font-body)');
           });
         });
       });
@@ -615,7 +615,7 @@
           node.circle.setAttribute('fill', accentColor);
           node.circle.setAttribute('r', '10');
           node.text.setAttribute('fill', accentColor);
-          node.text.setAttribute('font-weight', '500');
+          node.text.setAttribute('font-weight', '500'); node.text.setAttribute('font-family', "'Necto Mono', monospace");
           node.pill.setAttribute('opacity', '1');
         }
 
@@ -629,7 +629,7 @@
           node.circle.setAttribute('fill', defaultCircle);
           node.circle.setAttribute('r', '8');
           node.text.setAttribute('fill', defaultText);
-          node.text.removeAttribute('font-weight');
+          node.text.removeAttribute('font-weight'); node.text.setAttribute('font-family', 'var(--font-body)');
            node.pill.setAttribute('opacity', '0');
 
 
@@ -859,14 +859,22 @@ function updateConnections() {
     const lightbox = document.getElementById('lightbox');
     const lightboxImg = document.getElementById('lightbox-img');
 
-    document.querySelectorAll('img:not(.floating-img):not(.project-card-img):not(.writing-image img):not(.carousel-img):not(.cluster-img)').forEach(img => {
-      img.style.cursor = 'zoom-in';
-      img.addEventListener('click', () => {
-        lightboxImg.src = img.src;
-        lightboxImg.alt = img.alt;
-        lightbox.style.display = 'flex';
-        document.body.classList.add('lightbox-open');
-      });
+    // One delegated handler: every image on the page zooms, including images inside layout blocks
+    // (carousel, pair, row, side, carousels) and slideshow slides. The exclusions are the home/list images.
+    const NO_ZOOM = '.floating-img, .project-card-img, .carousel-img, .cluster-img, .writing-image img, #lightbox-img';
+    let touchMoved = false;
+    document.addEventListener('touchstart', () => { touchMoved = false; }, { passive: true });
+    document.addEventListener('touchmove', () => { touchMoved = true; }, { passive: true });
+    document.querySelectorAll('img').forEach(img => {
+      if (!img.matches(NO_ZOOM)) img.style.cursor = 'zoom-in';
+    });
+    document.addEventListener('click', (e) => {
+      const img = e.target.closest && e.target.closest('img');
+      if (!img || img.matches(NO_ZOOM) || img.closest('a') || touchMoved) return;
+      lightboxImg.src = img.currentSrc || img.src;
+      lightboxImg.alt = img.alt;
+      lightbox.style.display = 'flex';
+      document.body.classList.add('lightbox-open');
     });
 
     lightbox.addEventListener('click', () => {
