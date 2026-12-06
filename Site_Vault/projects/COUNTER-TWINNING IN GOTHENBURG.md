@@ -1,124 +1,241 @@
 ---
 title: COUNTER-TWINNING IN GOTHENBURG
-description: Interactive prototypes used to document and investigate the city's push back against the Gazaplatsen encampment.
+description: A series of three prototypes exploring the integration of contestatory voices in urban digital twinning practices.
+introduction: How participatory does Virtual Gothenburg truly plan to be?
 date: "2025"
+role: Design researcher, Creative technologist
+orgs: HDK Valand, Gothenburg University
+funded:
+collaborator: Mourdjen Bari
+location: Gothenburg, Sweden
 headerimage: /assets/img/T1_demo.gif
 tags:
   - designresearch
   - participatorydesign
   - gamingculture
   - urbanfutures
-  - spotlight
+  - creativecoding
+  - digitalinfrastructures
+  - opensource
 layout: layouts/projects.njk
-introduction: An investigation of Gothenburg’s urban digital twinning ecosystem and its actors’ ability to provide opportunities for meaningful civic engagement.
-role: Design researcher, Creative technologist
-orgs: HDK Valand, Gothenburg University
-funded:
-collaborator: Mourdjen Bari
-location: Gothenburg, Sweden
 permalink: /projects/counter-twinning-in-gothenburg/
+published: true
+approved: true
 ---
-## Overview
+## 01. Overview
 
-| **BRIEF**                                                                                                                                                                                                                                                                                                                                                                       | **APPROACH**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Investigate the participatory capabilities of [urban digital twinning efforts under way in Gothenburg](https://goteborg.se/wps/portal/start/goteborg-vaxer/sa-planeras-staden/goteborgs-digitala-tvilling/in-english-about-gothenburgs-digital-twin). <br><br>Do they reflect the city's stated commitment to meaningful participation or do they pray to tokenistic placation? | Through a practice-led research approach, I used interviews, document analysis, the shadowing of an urban digital twin in development (the [KultVis](https://smartbuilt.se/in-english/projects/innovations-and-new-applications/visualization-of-cultural-values-in-urban-planning-in-a-digital-twin/)), as well as my own production of three digital twinning prototypes created in [Gazaplatsen](https://www.instagram.com/gustudentsforpalestine/?hl=en) to engage in a critical reflection on how the city might better meet its stated goals and uphold the values of the Right to the Smart City. |
-<br>
+This project, developed as part of my MFA in Design at [HDK-Valand](https://www.hdk-valand.gu.se/en), critically examines the participatory claims made regarding [urban digital twinning efforts under way in Gothenburg](https://goteborg.se/wps/portal/start/goteborg-vaxer/sa-planeras-staden/goteborgs-digitala-tvilling/in-english-about-gothenburgs-digital-twin) by their developers. 
+
+The project resulted in an exploration of how [counter-cartography](https://hugopilate.com/gazaplatsenWiki/COUNTER-CARTOGRAPHY) might be used to challenge tokenizing ideas about civic participation through urban digital twins, and exercise what Rob Kitchin and colleagues call [the Right to the Smart City](https://bookstore.emerald.com/right-to-the-smart-city-hb-9781787691407.html). 
+
+
+
+:::side
 
 ![[IntroWkiGP.gif]]
 
-<br>
-<br>
+Using a situated research-through-design approach, I conducted interviews, document analysis, the shadowing of an urban digital twin in development (the [KultVis](https://smartbuilt.se/in-english/projects/innovations-and-new-applications/visualization-of-cultural-values-in-urban-planning-in-a-digital-twin/)) to better understand existing twinning efforts. In parallel to this work, I underwent my own production of three digital twinning prototypes to document the site of [Gazaplatsen](https://www.instagram.com/gustudentsforpalestine/?hl=en) an encampment erected against the genocide in Gaza, which stood for 192 in front of Gothenburg University's administrative building, and which would finally be removed by a coordinated effort between the local police and the [Liberalerna](https://www.liberalerna.se/) party.
 
-## Urban Digital Twinning in Gothenburg
-
-The work resulted in the shadowing of the development of the [KultVis](https://smartbuilt.se/in-english/projects/innovations-and-new-applications/visualization-of-cultural-values-in-urban-planning-in-a-digital-twin/) digital twin and the production of my own digital twin prototypes inspired by the practice of counter-cartography. 
-
-These two approaches to twinning revolved around two key sites, respectively, the [Gothenburg Film Studios](https://www.gothenburgfilmstudios.com/) and the [Gazaplatsen](https://www.instagram.com/gustudentsforpalestine/?hl=en)  encampment. The former was chosen prior to my joining the project as a site where economic development and cultural production cohabit fruitfully. The latter, a protest site, was chosen to explore how a city's digital twin might engage with efforts of civic contestation in a way that reflects the interests of its residents.
-
-An in-depth account of the research, in other words my Masters Thesis, [can be found here (📑)](https://gupea.ub.gu.se/items/07921d88-13fc-46f2-8ca3-df36e2742c78).
-<br>
-
-| :::carousel ![[20241211_114343.jpg]]<br>![[20250317_112208.jpg]]:::                                                                                                                                                                                                                                                                                                                              | :::carousel![[20241023_130201.jpg]]<br>![[Screenshot-2024-12-17-170301.png]] :::                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Formal twinning — KultVis**                                                                                                                                                                                                                                                                                                                                                                    | **Informal twinning — Gazaplatsen**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| Research into Gothenburg's ecosystem surfaced concerns around the limited abilities available for civic actors to engage with Gothenburg's urban twinning projects (Special attention was paid to Virtual Gothenburg, and the Virtual Gothenburg Lab productions).<br><br>                                                                                                                       | In parallel to my investigation of formal twinning settings, I conducted a series of on-site interviews, subjective mappings, and rapid prototyping loops in Gazaplatsen to explore the value of more adhoc twinning approaches in documenting civic events that do not fit the city's current vision for itself.<br><br><br>                                                                                                                                                                                             |
-| <span class="u">Key Insights:</span><br>Participation limited to commenting pre-existing models and simulations<br><br>Twins remain in early development with little to no possibility for modding or adapting.<br><br>Twinning development is heavily dependent on interest from the tourism and gaming industries, resulting in reductive, consumerist, understandings of the city's activity. | <span class="u">Key Insights:</span><br>In order to be relevant to activist-led applications, urban twinning practices must allow for pluralistic forms of expression and adhoc modes of productions.<br><br>Twinning that fosters civic sensemaking and visioning need-not only be future facing, but can instead also operate as an archive of meaningful moments.<br><br>Spatial computing technologies remain underexplored in activist circles as means of aggregating information, and communicating their visions. |
-|                                                                                                                                                                                                                                                                                                                                                                                                  |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-
-
-## Urban Digital Twinning meets Counter-Cartography
-Fairly early on, I knew I wanted to explore how to document contested spaces in urban digital twins, in the hope that one day, this might become a more common, crowdsourced practice.
-
-:::carousel
-![[ThesisPremise02.png]]
-![[thesisPremise01.png]]
+<br><br>
+My thesis can be found [here](https://gupea.ub.gu.se/items/07921d88-13fc-46f2-8ca3-df36e2742c78).
 :::
 
-There are many ways to bridge GIS data with more ground-based, personal accounts, defining the structure through which to do this was a great challenge. The choice of the final three formats (Investigative Sandbox, Online Memorial, Conversation Simulator), was at first more of a technical and temporal choice: to visualize the encampment through three distinct timescales and to challenge myself to use distinct mediums to bring them to life.
+
+## 02. The Counter-Twins
+The research project resulted in the production of three counter-twinning prototypes, digital reconstructions of the encampment seeking to explore potential overlaps between urban twinning and counter-cartography practices. Together they capture different aspects of the life of the Gazapaltsen encampment, where I developed them. They are also accessible via the [Virtual Gazaplatsen Lab](https://tinyurl.com/GPmapping) alongside a database of the events of the life of the encampment and its coverage in news media.
+
+<a href="#prototypes-in-action">Skip to section 5 to see the prototypes in action</a>
+
+:::side
+![[T1_demo.gif]]
+![[WhatsApp Image 2025-05-20 at 18.15.14.jpeg]]
+
+<span class="u">The Investigative Sandbox:</span><br>An archive of the life of the camp mixing GIS data with found footage of the encampment, used to reflect on the power dynamics at play in and around the camp.
 
 
-|                           |                     |                           |
-| ------------------------- | ------------------- | ------------------------- |
-| ![[SketchesUI001(2).jpg]] | ![[TwinProtos.jpg]] | ![[Untitled_Artwork.jpg]] |
+:::
+
+:::side
+![[T2_demo.gif]]
+![[WhatsApp Image 2025-05-20 at 18.00.48 1.jpeg]]
+
+<span class="u">The Online Memorial:</span><br>A subjective 3D depiction of the camp mixing photogrammetric captures, sound recordings and imagery found on social media.
+
+:::
+
+:::side
+![[T3_UiMockups-01.png]]
+![[WhatsApp Image 2025-05-20 at 18.00.47.jpeg]]
+
+<span class="u">The Ideological Simulator:</span><br>A real-time conversation environment in which actors like student protestors or representatives of the leadership interact, surfacing a variety of perspectives on the camp's presence in Gothenburg.
+
+:::
 
 
-A key objective of my design process was to craft a unique visual tone to the virtual immersion into the encampment, one that could reflect the adhoc, plural, and improvisational nature of the encampment. To do so, I specifically explored the use of drawing and collage in 3D space, in order to both convey a sense of incompleteness and conscientiousness.
-
-<iframe title="vimeo-player" src="https://player.vimeo.com/video/1039988242?h=a677965c91" class="pdf-embed" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" allowfullscreen> </iframe>
-
-An early demonstration of what would become the Online Memorial shows the underlying structure of the space, paced through a series of vignettes. This structure carried through to the final design.
 
 
 
-|                                       |                  |                                       |                           |                                       |
-| ------------------------------------- | ---------------- | ------------------------------------- | ------------------------- | ------------------------------------- |
-| ![[Screenshot 2024-12-17 193426.png]] | ![[Scan002.png]] | ![[Screenshot-2024-12-17-170312.png]] | ![[fig_image_35_179.png]] | ![[Screenshot 2025-02-05 175528.png]] |
-|                                       |                  |                                       |                           |                                       |
 
 
-## Outcome: Counter-twinning
-The outcome of this exploration is the development of "counter-twinning" a method inspired by counter-cartography and the discipline of [Forensic Architecture](https://forensic-architecture.org/) pioneered by the eponymous research agency. a method that subverts existing digital mapping and 3D modeling platforms to document marginalized spatial narratives and acts of collective resistance. Rather than adding features to existing urban digital twins, counter-twinning advocates for civic actors to appropriate and reconfigure the technical tools that constitute Gothenburg's digital ecosystem to gain negotiation power and visibility. 
+## 03. SITE 1 / Observing exisiting twinning practices
 
-This work culminated in the production of three counter-twinning prototypes and an open repository or wiki ([Virtual Gazaplatsen Lab](https://tinyurl.com/GPmapping)), offering a foundation for reimagining digital twins as public assets for collective liberation.
+<span class="u">The KultVis:</span><br>
+The first prong of the research involved investigating ongoing urban digital twinning efforts in Gothenburg. This phase of the research resulted in the shadowing of the development of the [KultVis](https://smartbuilt.se/in-english/projects/innovations-and-new-applications/visualization-of-cultural-values-in-urban-planning-in-a-digital-twin/) digital twin and conducting interviews with researchers and practitioners involved in local twinning efforts including [Eric Jeansson](https://goeteborgs-stad.mynewsdesk.com/pressreleases/saa-kan-digitala-tvillingar-goera-staeder-mer-tillgaengliga-3447665), [Liane Thuvander](https://research.chalmers.se/en/person/stendel) and [Emilio Brandao Cruz](https://research.chalmers.se/en/person/brandao).
 
+The Kultvis took as its test context the area surrounding the [Gothenburg Film Studios](https://www.gothenburgfilmstudios.com/) which will soon undergo significant redevelopment. Through a series of five discussions, workshops (which I co-facilitated), and show-and-tell sessions with existing local mapping practitioners, the vision and brief of the Kultvis was incrementally shaped and iterated upon. During this time, I was able to observe power dynamics between planners, software developers, city representatives, were being negotiated, and how different planning ideologies were brought into confrontation.
+
+:::side
+![[20241211_102805.jpg]]
+![[20241211_114343.jpg]]
+![[20241211_102605.jpg]]
+
+<span class="u">Shadowing the development of the KultVis:</span><br>
+For five months I sat in on vision alignment meetings for the development of the [Kultvis](https://research.chalmers.se/en/project/11649), an urban digital twin developed at the [Chalmers Digital Twinning Center](https://dtcc.chalmers.se/), in collaboration with the [municipality of Gothenburg](https://goteborg.se/wps/portal/start/goteborg-vaxer/sa-planeras-staden/goteborgs-digitala-tvilling/in-english-about-gothenburgs-digital-twin) in an effort to ensure cultural values and activities are factored into future urban planning decisions to be facilitated by [Virtual Gothenburg](https://hugopilate.com/gazaplatsenWiki/003_GOTHENBURG-TWINNING-ECOSYSTEM/Virtual-Gothenburg) once put into use.
+:::
+
+:::side
+![[20250317_112208.jpg]]
+
+<span class="u">Research Insights:</span><br>
+Research into Gothenburg's twinning practices surfaced concerns around the limited abilities available for civic actors to engage with Gothenburg's urban twinning projects. Participation is limited to commenting pre-existing models and simulations. 
+<br><br>
+Twins remain in early development with little to no possibility for modding or adapting, and their development is heavily dependent on interest from the tourism and gaming industries, resulting in reductive, consumerist understandings of the city's activity.
+:::
+## 03. SITE 2 / Reimagining twinning practices
+
+<span class="u">Gazaplatsen:</span><br>
+[Gazaplatsen](https://www.instagram.com/gustudentsforpalestine/?hl=en) was a student encampment set up by [Gothenburg University](https://www.gu.se/en) and [Chalmers](https://www.chalmers.se/en/) students and members of civil society to confront the university with its complicity in the genocide in Gaza and the ongoing occupation of Palestine, largely through EU-funded projects with Israeli universities, as documented in the [WASSAP reports](https://wassap.se/2024/09/21/bds-report-to-swedish-universities/). It stood for 192 days, from 14 May 2024, marking the start of the [Nakba](https://en.wikipedia.org/wiki/Nakba), until 22 November 2024, after the first few days of snow.
+
+:::carousel
+![[20240516_194654.jpg]]
+![[20241121_095412.jpg]]
+
+
+
+![[20241118_202846.jpg]]
+![[20241122_065146.jpg]]
+![[20241122_082008.jpg]]
+
+:::
+
+
+
+:::side
+![[20241023_130201.jpg]]
+![[20241023_123510.jpg]]
+![[20241023_131136.jpg]]
+
+
+<span class="u">Counter-cartography from Gazaplatsen:</span><br>Eyal Weizman of [Forensic Architecture](https://forensic-architecture.org/), drawing on Edward Said, describes counter-cartography as a "psychogeographical representation of the daily lives of the oppressed" that removes "the privilege of mapping from the state." I was inspired by how Forensic Architecture applies this methodology through the production of multimedia digital reconstructions that help gather situated testimonies, an approach refined over decades of documenting state and corporate violence.
+:::
+
+:::side
+![[fig_image_32_162.png]]
+![[20241022_162424.jpg]]
+
+I was interested in seeing how such methods could be used to document ongoing contestation movements, and perhaps provide strategic insights to activists involved in such actions, and in turn reflect on the value of framing them (somewhat cheekily) as modes of participation in urban twinning practices.
 <br>
 
-
-**I. Counter-twinning as a method**
-
-|                                                                                                                                                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| :::carousel![[fig_image_40_197.png]]![[fig_image_32_162.png]]![[fig_image_50_225.jpeg]]![[fig_image_19_112.jpeg]]<br>![[Screenshot-2025-05-06-135458.png]]<br>::: | In the context of this project, counter-twinning was used to document the mobilization of Gothenburg’s inhabitants through spatial analysis, photomontages based on crowdsourced media, and the production of a real-time conversation simulator. <br><br>I want to make clear that I am not seeking to reduce civic engagement to protest culture and its archiving, but rather to frame as civic engagement the very act of counter-twinning and occupying space in Gothenburg’s digital twinning landscape. <br><br>It is crucial to find ways for individuals and groups involved in contesting the city’s activities to find use in urban digital twins and engaging in discourse on their very use. This is especially pressing since more common uses of urban digital twins in relation to protest culture at the moment tend to revolve more around its prediction, containment, and repression. |
-|                                                                                                                                                                   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-
-![[fig_image_26_28590.png]]
-
-**II. Virtual Gazaplatsen Lab**
-
-|                                                                                                                                                                                                                              |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| :::carousel <br>![[GBGlionv2.png]]<br>![[T1_demo.gif]]![[T2_demo.gif]] ![[WhatsApp Image 2025-05-20 at 18.15.14.jpeg]] ![[WhatsApp Image 2025-05-20 at 18.00.48 1.jpeg]] ![[WhatsApp Image 2025-05-20 at 18.00.47.jpeg]] ::: | The Virtual Gazaplatsen Lab (VGL), is a nod to the Virtual Gothenburg Lab, a platform through which several urban digital twinning efforts have been organized.<br><br>This VGL however, is the online repository where I have documented the three prototypes that emerged from the project and the database of events, scans, news coverage, capturing the Gazaplatsen encampment's digital footprint.<br><br>The lab's wiki can be [visited here 🍉](https://tinyurl.com/GPmapping). |
-
-**III. The Counter-Twin Prototypes**
-
-|                                                                                                                                                                                                                                                                                                                                                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <iframe src="https://player.vimeo.com/video/1092278855?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" width=100% frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="THE INVESTIGATIVE SANDBOX \| COUNTER-TWIN PROTOTYPE 1"></iframe>      | [Investigative Sandbox](https://juzbox.github.io/gazaplatsenWiki/001_COUNTER-TWINNING-PROTOTYPES/INVESTIGATIVE-SANDBOX)<br><br>An archive of the life of the camp mixing GIS data with found footage of the encampment used to reflect on the power dynamics at play in and around the camp.<br><br><br><br><br>                                                                                                                        |
-| <iframe src="https://player.vimeo.com/video/1092354465?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" width=100% frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="THE CONVERSATION SIMULATOR \| COUNTER-TWIN PROTOTYPE 3"></iframe><br> | [Online Memorial](https://juzbox.github.io/gazaplatsenWiki/001_COUNTER-TWINNING-PROTOTYPES/ONLINE-MEMORIAL)<br><br>A subjective 3D depiction of the camp mixing photogrammetric captures, sound recordings and imagery found on social media to create a slightly surreal portrait of the spirit of the camp and how it confronted visitors with the cyclical nature of the violence inflicted upon the Palestinian people.<br><br><br> |
-| <iframe src="https://player.vimeo.com/video/1092279936?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" width=100% frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="THE ONLINE MEMORIAL \| COUNTER-TWIN PROTOTYPE 2"></iframe>            | [Ideological Simulator](https://juzbox.github.io/gazaplatsenWiki/001_COUNTER-TWINNING-PROTOTYPES/CONVERSATION-SIMULATOR)<br><br>A real-time conversation simulation environment in which different actors like student protestors or representatives of the leadership can be made to interact surfacing a variety of perspectives regarding the camp’s presence in Gothenburg, and the cause it stood for.                             |
-|                                                                                                                                                                                                                                                                                                                                                                         |                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+At the camp, this resulted in the facilitation of five mapping and test sessions, during the encampment and after its eviction. We produced hand-drawn maps, 3D scans of spaces of specific meaning, audio recordings, and an aggregation of social media posts and police reports, which I used to prototype three different ways of reconstructing the camp.
+:::
+<br>
+:::side
+![[fig_image_40_197.png]]
 
 
-
+<span class="u">Research Insights:</span><br>
+Because the camp was removed and the city's twin has no place for it, the purpose of these reconstructions shifted from more conventional strategic sandbox environments, to co-produced archives of the life of the encampment. They shift the privilege of mapping from the municipality to those who lived the camp, and suggest counter-twinning can be used as a means of resisting erasure.
 <br>
 <br>
+However, the relation between planning, remembering, projecting, and reflecting, were constantly blurred. The screenshot here is an example of this, where a friend of mine, following a test session, showed me how he had created his own 3D model of a possible artistic installation that would have been displayed for the one year anniversary of the encampment, using Google Sketchup and freely accessible satellite imagery of the city.
+:::
+
+## 04. Design process
 
 
-**IV. Reflections on the Gothenburg twinning ecosystem**
-  
-|                                                                                                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| -------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| :::carousel![[20241030_153303.jpg]]![[fig_image_33_173.png]]![[20250324_144438.jpg]]![[20250323_152003.jpg]]::: | Prior to the start of this project, I had come across carts provided to young musicians by the city of Gothenburg. Since then, I have been somewhat obsessed with imagining what a similar adhoc version of urban twinning equipment might look like.<br><br>The cart is a strong symbol for the fluidity and adaptability of the city's creative infrastructure, willing to meet its inhabitants (both artists and audience) in public, outside of formal spaces like its operas and concert venues.<br><br>While the experience of music is very different from that of twinning, the analogy still stands. The city would benefit from developing its participatory infrastructure through game jams, public mapping events, paid summer surveying jobs.<br><br>Interestingly enough, while I was not allowed to borrow the city's carts for my project (the association with Gaza was deemed too sensitive), I was able to borrow the cart used at the weekly protests in support of Palestine to create a proof-of-concept of what a portable, human-scaled, participatory kit might look like. |
+<span class="u">Design challenge 01: Conceptualizing narrative environments:</span><br>
+During the project I experimented with different degrees of editorialization and narrative styles. While my point of departure were [Forensic Architecture](https://forensic-architecture.org/)'s digital reconstructions, and I had used similar tools to collect situated testimonies, deciding how to make these same 3D spaces into public-facing environments was a key design challenge.
 
 
+:::carousel
+![[SketchesUI001(2).jpg]]
+![[TwinProtos.jpg]]
+![[Untitled_Artwork.jpg]]
+
+
+![[Screenshot 2025-03-24 234606.png]]
+
+![[Screenshot 2025-03-19 204913.png]]
+
+![[Screenshot 2024-12-17 194701.png]]
+:::
+
+
+<span class="u">Design challenge 02: Blending GIS data and personal accounts:</span><br>I also sought to develop distinct aesthetics finding different ways of collaging 3D scans, screenshots, GIS data, in an effort to create a visual tone aware of its own incompleteness. This approach was heavily inspired by [Hito Steyerl](https://www.eipcp.net/e/projects/heterolingual/files/hitosteyerl/print.html)'s concept of fractional spaces, and how to design around them rather than seeking to hide them.
+
+:::row
+![[20250128_141756.jpg]]
+![[Screenshot-2024-12-17-170301.png]]
+![[fig_image_35_179.png]] ![[Scan002.png]]
+![[Screenshot 2025-02-05 175528.png]]
+![[Screenshot 2025-03-24 231149.png]]
+:::
+
+<span class="u">Design challenge 03: Mobile modes of interactions:</span> <br>
+Throughout the project, the question of mobility (taking the twin to the encampment for instance), became a recurring concern. To address this, I first used modular joinery from [openstructures](https://openstructures.net/), which I adapted for my purposes in order to create displays I could change according to different uses and contexts. Later, I used the same joinery system to adapt a rolling cart to my needs. The mobility concern however also became the main reason for making the second counter-twin web-friendly.
+
+
+
+:::row
+![[20241003_152749.jpg]]
+
+![[20241105_075026.jpg]]
+
+![[20250116_155756.jpg]]
+![[ezgif-12c9a7fe19e2277e.gif]]
+
+![[watermelon_GP_GU.gif]]
+
+![[20250221_151751.jpg]]
+![[20250325_131723.jpg]]
+:::
+
+<span class="u">Design challenge 04: Degrees of virtual freedom:</span><br>Things clicked when I started using [Touchdesigner](https://derivative.ca/) and [Newart.city](https://newart.city/). through these I could create very iterative spatial prototptypes that provided very different modes on interaction, the former being more directed and the latter more free.
+
+
+<div class="video-row two">
+<div class="video-item"><iframe class="video-embed" src="https://player.vimeo.com/video/1029828218?h=eed80d318e" title="Proof of concept" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+<div class="video-item"><iframe class="video-embed" src="https://player.vimeo.com/video/1039988242?h=a677965c91" title="Early demonstration of the Online Memorial" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+</div>
+
+
+
+
+<a id="prototypes-in-action"></a>
+
+## 05. The prototypes in action
+
+<div class="video-row">
+<div class="video-item"><iframe class="video-embed" src="https://player.vimeo.com/video/1092278855" title="The Investigative Sandbox" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe><p class="video-title"><a href="https://juzbox.github.io/gazaplatsenWiki/001_COUNTER-TWINNING-PROTOTYPES/INVESTIGATIVE-SANDBOX">Investigative Sandbox</a></p><p>An archive of the life of the camp mixing GIS data with found footage of the encampment used to reflect on the power dynamics at play in and around the camp.</p></div>
+<div class="video-item"><iframe class="video-embed" src="https://player.vimeo.com/video/1092354465" title="The Online Memorial" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe><p class="video-title"><a href="https://juzbox.github.io/gazaplatsenWiki/001_COUNTER-TWINNING-PROTOTYPES/ONLINE-MEMORIAL">Online Memorial</a></p><p>A subjective 3D depiction of the camp mixing photogrammetric captures, sound recordings and imagery found on social media to create a slightly surreal portrait of the spirit of the camp and how it confronted visitors with the cyclical nature of the violence inflicted upon the Palestinian people.</p></div>
+<div class="video-item"><iframe class="video-embed" src="https://player.vimeo.com/video/1092279936" title="The Ideological Simulator" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe><p class="video-title"><a href="https://juzbox.github.io/gazaplatsenWiki/001_COUNTER-TWINNING-PROTOTYPES/CONVERSATION-SIMULATOR">Ideological Simulator</a></p><p>A real-time conversation simulation environment in which different actors like student protestors or representatives of the leadership can be made to interact surfacing a variety of perspectives regarding the camp’s presence in Gothenburg, and the cause it stood for.</p></div>
+</div>
+
+## 06. Reflections on the project
+:::side
+![[20241030_153303.jpg]]
+![[20250324_144438.jpg]]
+![[20250323_152003.jpg]]
+
+Before this project, I had come across carts provided to young musicians by the city of Gothenburg, and imagined what a similar ad hoc version of urban twinning equipment might look like. The cart is a strong symbol for the fluidity and adaptability of the city's creative infrastructure, unaffraid to meet its inhabitants where they are. <br><Br>
+The city could benefit from developing its participatory infrastructure through more decentralized knowledge building formats like game jams, public mapping events and paid summer surveying jobs. <br><br>
+I ended up asking someone at the city responsible for the lending of the carts, if I could borrow one with the Gothenburg city logo for my project. While I was not allowed to borrow it (the association with Gaza was deemed too sensitive), I instead borrowed the cart used at the weekly protests in support of Palestine to create a proof-of-concept of a portable, human-scaled, participatory kit.
+
+<br><br>
+Urban digital twins, like the cart, are surprisingly versatile, and should not be reduced to normalizing the worldviews of those in power, they too can be put to serve counter-powers.
+:::
+
+
+:::corner
+![[GBGlionv2.png]]
+:::

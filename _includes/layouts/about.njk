@@ -6,6 +6,24 @@ layout: layouts/base.njk
   {{ content | markdown | safe }}
 
 
+{% if cv.roles.length %}
+<section class="cv-accordion" aria-label="Selected experience">
+  <h2>SELECTED EXPERIENCE</h2>
+  {% for role in cv.roles %}
+  <details class="cv-role" name="cv-experience">
+    <summary>
+      <span class="cv-role-title">{{ role.title }}</span>
+      <span class="cv-role-meta">{{ role.meta }}</span>
+    </summary>
+    <div class="cv-role-body">{{ role.html | safe }}</div>
+  </details>
+  {% endfor %}
+  {% if cv.pdf %}
+  <p class="cv-download"><a href="/assets/Hugo_Pilate_CV.pdf" download>Download full CV (PDF) &darr;</a></p>
+  {% endif %}
+</section>
+{% endif %}
+
 <div class="social-icons">
   <!-- LinkedIn -->
   <a href="https://www.linkedin.com/in/hugopilate/" class="social-icon" aria-label="LinkedIn">
@@ -41,7 +59,7 @@ layout: layouts/base.njk
 <p class="site-credits">
   Last updated on <strong id="last-updated"></strong>. 
   Built using a customised version of <a href="https://www.11ty.dev/">11ty ↗</a> and <a href="https://obsidian.md/">Obsidian ↗</a> 
-  with <a href="https://www.grillitype.com/typeface/gt-cinetype">GT Cinetype ↗</a> and careful guidance from <a href="https://salilparekh.work/">Salil Parekh</a>. 
+  with <a href="https://www.collletttivo.it/typefaces/necto-mono">Necto Mono ↗</a> by Marco Condello (<a href="https://www.collletttivo.it/">Collletttivo ↗</a>) for titles, <a href="https://www.cooperhewitt.org/open-source-at-cooper-hewitt/cooper-hewitt-the-typeface-by-chester-jenkins/">Cooper Hewitt ↗</a> by Chester Jenkins for body text and, on hover over titles, <a href="https://velvetyne.fr/fonts/anthony/">Anthony ↗</a> by Sun Young Oh, and careful guidance from <a href="https://salilparekh.work/">Salil Parekh</a>. 
 </p>
 
 </div>

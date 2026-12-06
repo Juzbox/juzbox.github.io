@@ -5,7 +5,6 @@ date: "2018"
 headerimage: /assets/img/AlgoCover.png
 tags:
   - participatorydesign
-  - sketchbook
 layout: layouts/projects.njk
 introduction: A series of staple-stiches sketchbook samplings
 role: All-in-one
@@ -14,6 +13,8 @@ funded:
 collaborator:
 location: Delhi, India
 permalink: false
+published: false
+approved: false
 ---
 ## Overview
 

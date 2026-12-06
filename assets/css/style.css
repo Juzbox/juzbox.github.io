@@ -2,49 +2,99 @@
    FONTS
    ============================================ */
 
+/* GT Cinetype *Trial* has no glyphs for ! " # $ % & ' ( ) * + / : ; < = > ? @ [ ] and typographic punctuation,
+   so the browser fell back to a generic font whose weight did not match. These faces cover only the missing
+   characters, at the same weights (100/300/500) as the Cinetype faces, so punctuation follows the text's weight. */
+/* ---- TITLE FONTS (both SIL OFL): Sani Trixie Sans at rest, Gap Sans (its redesigned fork) on hover.
+   weight range declared so the browser never fakes a bold; Cinetype stays the body font ---- */
 @font-face {
-  font-family: 'Cinetype';
-  src: url('/assets/fonts/GT-Cinetype-Light-Trial.otf') format('opentype');
-  font-weight: 100;
-  font-style: normal;
+  font-family: 'Necto Mono';
+  src: url('/assets/fonts/NectoMono-Regular.woff2') format('woff2');
+  font-weight: 100 900; font-style: normal; font-display: swap;
 }
-
-
-@font-face {
-  font-family: 'Cinetype';
-  src: url('/assets/fonts/GT-Cinetype-Regular-Trial.otf') format('opentype');
-  font-weight: 300;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'PPValve';
-  src: url('/assets/fonts/PPValve-PlainExtrabold.otf') format('opentype');
-  font-weight: 500;
-  font-style: normal;
-}
-
 @font-face {
   font-family: 'Anthony';
   src: url('/assets/fonts/Anthony.otf') format('opentype');
-  font-weight: 800;
-  font-style: normal;
+  font-weight: 100 900; font-style: normal; font-display: swap;
 }
-
+/* Cooper Hewitt (SIL OFL, Cooper Hewitt Smithsonian Design Museum): body copy */
 @font-face {
-  font-family: 'Cinetype';
-  src: url('/assets/fonts/GT-Cinetype-Bold-Trial.otf') format('opentype');
+  font-family: 'Cooper Hewitt';
+  src: url('/assets/fonts/CooperHewitt-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cooper Hewitt';
+  src: url('/assets/fonts/CooperHewitt-LightItalic.woff2') format('woff2');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cooper Hewitt';
+  src: url('/assets/fonts/CooperHewitt-Book.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cooper Hewitt';
+  src: url('/assets/fonts/CooperHewitt-BookItalic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cooper Hewitt';
+  src: url('/assets/fonts/CooperHewitt-Medium.woff2') format('woff2');
   font-weight: 500;
   font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cooper Hewitt';
+  src: url('/assets/fonts/CooperHewitt-MediumItalic.woff2') format('woff2');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cooper Hewitt';
+  src: url('/assets/fonts/CooperHewitt-Semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cooper Hewitt';
+  src: url('/assets/fonts/CooperHewitt-SemiboldItalic.woff2') format('woff2');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cooper Hewitt';
+  src: url('/assets/fonts/CooperHewitt-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cooper Hewitt';
+  src: url('/assets/fonts/CooperHewitt-BoldItalic.woff2') format('woff2');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
 }
 
 /* ============================================
    DESIGN TOKENS
    ============================================ */
 :root {
-  --font-heading: 'Cinetype', sans-serif;
-  --font-body: 'Cinetype', sans-serif;
-  --font-about: 'PPValve', sans-serif;
+  --font-heading: 'Necto Mono', monospace;
+  --font-body: 'Cooper Hewitt', 'Necto Mono', monospace;
 
   --color-bg-home: #caffb8;
   --color-list: #feffdb;
@@ -81,7 +131,7 @@ html { font-size: 16px; }
    ============================================ */
 body {
   font-family: var(--font-body);
-  font-weight: 100;
+  font-weight: 400;
   background: var(--color-bg-home);
   color: var(--color-text);
   display: flex;
@@ -137,7 +187,7 @@ h2 {
 
 
 strong {
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.6rem;
   font-size: var(--font-size-h3);
 }
@@ -152,7 +202,7 @@ strong {
 /* Global link styles */
 a {
   color: var(--color-link);
-  font-weight: 300;
+  font-weight: 400;
   text-decoration: underline;
   text-decoration-style: wavy;
   text-decoration-thickness: 2px;
@@ -212,7 +262,7 @@ li::before {
 }
 
 li a {
-  font-weight: 300;
+  font-weight: 400;
 }
 
 li a:hover {
@@ -258,7 +308,8 @@ nav li::before { content: none; }
 nav a,
 nav a:link,
 nav a:visited {
-  font-weight: 300;
+  font-family: 'Necto Mono', monospace;
+  font-weight: 400;
   color: var(--color-nav-text);
   text-decoration: none;
   padding: 0.3rem;
@@ -403,7 +454,7 @@ nav a:hover,
 }
 
 .carousel-caption a:hover {
-  font-family: var(--font-about);
+  font-family: 'Anthony', 'Necto Mono', monospace;
   background: none;
   padding: 0;
   -webkit-filter: drop-shadow(0.1rem 0.1rem 0.6rem rgba(119, 56, 114, 0.37));
@@ -440,7 +491,7 @@ nav a:hover,
   color: white;
   font-family: var(--font-body);
   font-size: 1.5em;
-  font-weight: 300;
+  font-weight: 400;
 }
 
 .carousel-slide,
@@ -542,7 +593,7 @@ nav a:hover,
   border-radius: 2rem;
   border: 1px solid var(--color-text);
   text-decoration: none;
-  font-weight: 300;
+  font-weight: 400;
 }
 
 .project-meta .tag:hover {
@@ -594,7 +645,7 @@ nav a:hover,
 }
 
 .project-details .tag {
-  font-weight: 300;
+  font-weight: 400;
   font-size: var(--font-size-xs);
   padding: 0.2rem 0.6rem;
   border-radius: 2rem;
@@ -700,7 +751,7 @@ nav a:hover,
   color: var(--color-text);
   display: inline-block;
   padding: 0.3rem;
-  font-weight: 300;
+  font-weight: 400;
 }
 
 .toc a:hover {
@@ -850,7 +901,7 @@ nav a:hover,
 .list-title {
   font-family: var(--font-heading);
   font-size: var(--font-size-h1);
-  font-weight: 300;
+  font-weight: 400;
 }
 
 .tab-labels {
@@ -862,7 +913,7 @@ nav a:hover,
 .tag-btn {
   font-family: var(--font-body);
   font-size: var(--font-size-xs);
-  font-weight: 300;
+  font-weight: 400;
   padding: 0.2rem 1rem;
   border-radius: 2rem;
   border: 1px solid var(--color-text);
@@ -942,19 +993,11 @@ nav a:hover,
   font-size: var(--font-size-h2);
 }
 
-.project-card-info h2:hover {
-  font-style: italic;
-  -webkit-filter: drop-shadow(0px 0px 0px rgba(0,0,0,0));
-  filter: drop-shadow(0px 0px 0px rgba(0,0,0,0));
-}
-
-.project-card-info a:hover {
-  font-family: var(--font-about);
-  -webkit-filter: none;
-  filter: none;
-  background: none;
-  padding: 0;
-}
+/* project list: the link wraps only the title text, so hover (Gap Sans Bold, see end of file) triggers on the title alone */
+.project-card .project-card-info a,
+.project-card .project-card-info a:link,
+.project-card .project-card-info a:visited { display: inline-block; max-width: 100%; }
+.project-card-info a:hover { -webkit-filter: none; filter: none; background: none; padding: 0; }
 
 .year {
   font-size: var(--font-size-base);
@@ -1033,7 +1076,7 @@ svg#connections {
 .node-label:visited {
   font-family: var(--font-heading);
   font-size: var(--font-size-sm);
-  font-weight: 300;
+  font-weight: 400;
   color: var(--color-text);
   text-decoration: none;
   text-align: center;
@@ -1411,7 +1454,7 @@ body.lightbox-open nav {
   right: 1rem;
   background: none;
   border: none;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 1.5em;
   cursor: pointer;
   color: var(--color-nav-text);
@@ -1420,7 +1463,7 @@ body.lightbox-open nav {
 
 #mobile-nav-toggle {
   background: none;
-  font-weight: 300;
+  font-weight: 400;
   border: none;
   font-size: 1.2em;
   cursor: pointer;
@@ -1783,7 +1826,7 @@ margin-bottom: 2rem;
     box-shadow: 0 -6px 12px rgba(0, 0, 0, 0.1);
     font-family: var(--font-heading);
     font-size: var(--font-size-h2);
-    font-weight: 300;
+    font-weight: 400;
     color: var(--color-text);
     text-align: left;
     cursor: pointer;
@@ -1839,4 +1882,424 @@ margin-bottom: 2rem;
     margin-top: -8rem;
   }
 
+}
+
+
+/* Side-by-side image pair  (:::pair ... :::) */
+.img-pair {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+.img-pair > img { flex: 1 1 0; min-width: 0; width: auto; height: auto; display: block; }   /* flex-grow = picture proportion (set inline), so both pictures end up the same height */
+@media (max-width: 600px) {
+  .img-pair { flex-direction: column; }
+  .img-pair > img, .img-pair > .content-slideshow { flex: none !important; width: 100%; }
+}
+
+/* ---------- About page: work-experience accordion (content comes from CV.md) ---------- */
+.cv-accordion { text-align: left; margin: 4rem 0 3rem; }
+.cv-accordion h2 { text-align: center; margin-bottom: 1.5rem; }
+.cv-role { border-top: 1px solid var(--color-accent); }
+.cv-role:last-of-type { border-bottom: 1px solid var(--color-accent); }
+.cv-role summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  padding: .9rem 0;
+}
+.cv-role summary::-webkit-details-marker { display: none; }
+.cv-role summary::before { content: "+"; width: 1em; flex: none; color: var(--color-accent); }
+.cv-role[open] summary::before { content: "\2212"; }
+.cv-role-title { font-weight: 500; flex: 1; }
+.cv-role-meta { font-size: var(--font-size-xs); opacity: .75; text-align: right; white-space: nowrap; }
+.cv-role-body { padding: 0 0 1.2rem 2rem; font-size: .95em; }
+.cv-role-body p { margin: .5rem 0; }
+.cv-role-body ul { margin: .5rem 0; padding-left: 1.1rem; }
+.cv-role-body li { margin: .35rem 0; }
+@media (max-width: 700px) {
+  .cv-role summary { flex-wrap: wrap; }
+  .cv-role-meta { width: 100%; text-align: left; padding-left: 2rem; }
+  .cv-role-body { padding-left: 0; }
+}
+
+/* ---------- Project pages: running text is 60% of the content column; pictures, carousels and pairs stay full width ---------- */
+.project-content > p,
+.project-content > ul,
+.project-content > ol,
+.project-content > blockquote,
+.project-content > h2,
+.project-content > h3,
+.project-content > h4 { max-width: 60%; }
+.project-content > p:has(img),
+.project-content > p:has(iframe),
+.project-content > p:has(.content-slideshow),
+.project-content > p:has(.img-pair) { max-width: none; }
+@media (max-width: 600px) {
+  .project-content > p,
+  .project-content > ul,
+  .project-content > ol,
+  .project-content > blockquote,
+  .project-content > h2,
+  .project-content > h3,
+  .project-content > h4 { max-width: none; }
+}
+
+
+/* ---------- :::row  (3-6 images in one band)  and  :::side / :::side-right (picture next to text) ---------- */
+.img-row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; margin-bottom: 2rem; }
+.img-row img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.img-row > * { grid-column: span 2; }                       /* 3 images: one row of three, 6 images: 3 x 2 */
+.img-row.n4 > * { grid-column: span 3; }                    /* 4 images: 2 x 2 */
+.img-row.n5 > :nth-child(n+4) { grid-column: span 3; }      /* 5 images: three on top, two below */
+
+.side { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; margin-bottom: 2rem; }
+.side-right .side-img { order: 2; }
+.side-img img { width: 100%; height: auto; display: block; }
+.side-text > :first-child { margin-top: 0; }
+.side-text > :last-child { margin-bottom: 0; }
+
+@media (max-width: 900px) {
+  .side { grid-template-columns: 1fr; gap: 1rem; }
+  .side-right .side-img { order: 0; }
+}
+@media (max-width: 600px) {
+  .img-row, .img-row.n4 { grid-template-columns: 1fr 1fr; }
+  .img-row > *, .img-row.n4 > *, .img-row.n5 > :nth-child(n+4) { grid-column: span 1; }
+}
+
+
+/* ---------- Project subheading: the "introduction" line under the title ---------- */
+.project-meta .project-intro {
+  font-size: 1.45em;
+  line-height: 1.2;
+  font-weight: 500;
+  letter-spacing: -.005em;
+  color: var(--color-accent);
+  margin: .7rem 0 1.4rem;
+}
+@media (max-width: 1200px) {
+  .project-meta .project-intro { font-size: 1.3em; margin: .5rem 0 1rem; }
+}
+
+/* two carousels side by side (:::carousels) */
+.img-pair.carousel-pair .content-slideshow { flex: 1 1 0; min-width: 0; width: auto; margin-bottom: 0; }
+
+/* embedded YouTube / Vimeo players */
+.video-embed { display:block; width:100%; aspect-ratio:16 / 9; border:0; margin:0 0 2rem; }
+
+/* slideshow inside a side block (several pictures at the top of the block) */
+.side-img .content-slideshow { margin-bottom: 0; }
+
+/* three videos in a row (prototype demos) */
+.video-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 0 0 2rem; }
+.video-row .video-embed { margin-bottom: 0.75rem; }
+.video-row p { margin: 0.25rem 0; font-size: 0.95em; }
+.video-row .video-title { font-weight: 600; }
+@media (max-width: 900px) { .video-row { grid-template-columns: 1fr; } }
+
+/* in-page skip link */
+.skip-link { margin: 0 0 2rem; }
+.skip-link a { text-decoration: underline; }
+html { scroll-behavior: smooth; }
+#prototypes-in-action { scroll-margin-top: 6rem; }
+
+.video-row.two { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 900px) { .video-row.two { grid-template-columns: 1fr; } }
+
+/* text in a side block starts at the top edge of the picture */
+.side { align-items: start; }
+
+/* links have no padding at rest; the hover pill keeps its padding (and a matching negative margin so text does not jump) */
+a { padding: 0; }
+.project-details a { padding: 0; }
+.project-content a:hover,
+.side-text a:hover,
+.project-details a:not(.tag):not(.back-link):hover { margin: 0 -0.3rem; }
+
+/* :::corner  one small picture, bottom-right, 20% of the column width */
+.img-corner { display: flex; justify-content: flex-end; margin: 1rem 0 2rem; }
+.img-corner img { width: 20%; min-width: 110px; height: auto; display: block; }
+
+/* slideshow arrows: no pill, no box shadow; the glow follows the arrow character only (also on hover) */
+.content-prev, .content-next,
+.content-prev:hover, .content-next:hover {
+  background: none !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  margin: 0 !important;
+  text-decoration: none;
+  color: white;
+  -webkit-filter: drop-shadow(0.1rem 0.1rem 0.6rem rgba(119, 56, 114, 1));
+  filter: drop-shadow(0.1rem 0.1rem 0.6rem rgba(119, 56, 114, 1));
+}
+
+/* ---- links in reading text (project/writing body, meta, details, about, CV, teaching) ----
+   everything else (home lists, cards, nav, tags, TOC, social icons, mobile menu) keeps its original look */
+
+/* underline: dotted, dark accent green */
+:is(.project-content, .project-meta, .project-details, .about-content, .cv-role-body, .col-content) a:not(:is(.toc a, .tag, .tag-btn, .social-icon, .project-card a, nav a)) {
+  text-decoration-style: dotted;
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--color-accent);
+}
+
+/* hover: nav-lilac fill that swells outwards (padding grows 1px -> 15px, so there is no stroke seam) */
+:root { --link-hover-bg: var(--color-nav-bg); --link-hover-text: var(--color-text); }
+@keyframes link-swell {
+  from { padding: 1px; margin: 0 -1px; }
+  to   { padding: 15px; margin: 0 -15px; }
+}
+:is(.project-content, .project-meta, .project-details, .about-content, .cv-role-body, .col-content) a:not(:is(.toc a, .tag, .tag-btn, .social-icon, .project-card a, .project-card-info a, .mobile-nav-logo, .carousel-caption a, .title-link, .writing-title a, .writing-image a, .back-link, .content-prev, .content-next, nav a)):not(:has(> img)):hover {
+  background: var(--link-hover-bg);
+  color: var(--link-hover-text) !important;
+  border-radius: 999px;
+  box-shadow: none;
+  animation: link-swell 0.3s ease-out forwards;
+  -webkit-filter: none;
+  filter: none;
+  position: relative;
+  z-index: 2;
+}
+/* (no reduced-motion override: the 0.3s swell always plays) */
+
+/* ---- slideshow arrows: full-height side zones, so the arrow cursor never fights the zoom cursor ----
+   clicking left/right of the picture navigates; clicking the middle zooms */
+.content-prev, .content-next {
+  top: 0 !important;
+  bottom: 0 !important;
+  transform: none !important;
+  width: 16%;
+  min-width: 48px;
+  display: flex !important;
+  align-items: center;
+  padding: 0 0.6rem !important;
+  cursor: pointer !important;
+}
+.content-prev { left: 0 !important; justify-content: flex-start; }
+.content-next { right: 0 !important; justify-content: flex-end; }
+
+
+/* ---- slideshow arrows: stable hover (no size/padding change, no link-pill effect) ---- */
+.content-prev, .content-next {
+  transition: filter 0.2s ease, opacity 0.2s ease !important;
+  animation: none !important;
+  font-size: 1.5em !important;
+  padding: 0 0.6rem !important;
+  margin: 0 !important;
+  background: none !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  position: absolute;
+  z-index: 3;
+  opacity: 0.85;
+}
+.content-prev:hover, .content-next:hover {
+  animation: none !important;
+  font-size: 1.5em !important;
+  padding: 0 0.6rem !important;
+  margin: 0 !important;
+  background: none !important;
+  color: #fff !important;
+  opacity: 1;
+  -webkit-filter: drop-shadow(0 0 0.35rem rgba(119, 56, 114, 1)) drop-shadow(0 0 0.8rem rgba(119, 56, 114, 1)) !important;
+  filter: drop-shadow(0 0 0.35rem rgba(119, 56, 114, 1)) drop-shadow(0 0 0.8rem rgba(119, 56, 114, 1)) !important;
+}
+
+/* arrows: the text-link hover rule was flipping them to position:relative on hover (zone jumped, hover flickered). Lock the geometry. */
+.content-prev, .content-next,
+.content-prev:hover, .content-next:hover {
+  position: absolute !important;
+  top: 0 !important; bottom: 0 !important;
+  width: 16% !important; min-width: 48px;
+  transform: none !important;
+  transition: none !important;
+  animation: none !important;
+  z-index: 3 !important;
+  -webkit-filter: none !important;
+  filter: none !important;
+  text-shadow: 0 0 0.35rem rgba(119,56,114,1), 0 0 0.8rem rgba(119,56,114,1);
+}
+.content-prev { left: 0 !important; right: auto !important; }
+.content-next { right: 0 !important; left: auto !important; }
+.content-prev:hover, .content-next:hover { text-shadow: 0 0 0.3rem rgba(119,56,114,1), 0 0 0.6rem rgba(119,56,114,1), 0 0 1.2rem rgba(119,56,114,1); }
+
+/* arrows: white glyph, lilac pill that swells behind it on hover (same colour/feel as the text links) */
+.content-prev, .content-next { position: absolute; }
+.content-prev::before, .content-next::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 0; height: 0;
+  border-radius: 999px;
+  background: var(--link-hover-bg);
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  pointer-events: none;
+}
+.content-prev::before { left: calc(0.6rem + 0.38em); }
+.content-next::before { right: calc(0.6rem + 0.38em); transform: translate(50%, -50%); }
+.content-prev:hover::before, .content-next:hover::before { animation: arrow-swell 0.3s ease-out forwards; }
+@keyframes arrow-swell {
+  from { width: 0.4em; height: 0.4em; }
+  to   { width: 2.4em; height: 2.4em; }
+}
+.content-prev:hover, .content-next:hover {
+  color: #fff !important;
+  text-shadow: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .content-prev:hover::before, .content-next:hover::before { animation: none; width: 2.4em; height: 2.4em; }
+}
+
+/* arrows: pill grows by PADDING (like the text links), not width/height */
+.content-prev::before, .content-next::before {
+  box-sizing: content-box;
+  width: 0 !important; height: 0 !important;
+  padding: 0;
+  background: transparent;
+}
+.content-prev:hover::before, .content-next:hover::before {
+  background: var(--link-hover-bg);
+  animation: arrow-pad-swell 0.3s ease-out forwards;
+}
+@keyframes arrow-pad-swell {
+  from { padding: 1px; }
+  to   { padding: 1.2em; }
+}
+
+
+
+/* :::row  redesigned: pictures keep their original proportions; every line is justified to the same height */
+.img-row { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2rem; }
+.img-row-line { display: flex; gap: 1rem; align-items: stretch; }
+.img-row-line > img { flex: 1 1 0; min-width: 0; width: auto; height: auto; aspect-ratio: auto; object-fit: initial; display: block; }
+@media (max-width: 600px) {
+  .img-row-line { flex-direction: column; }
+  .img-row-line > img { flex: none !important; width: 100%; }
+}
+
+/* project list: equal columns (a long word in a title can no longer widen its column), so images and titles line up across each row */
+.project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.project-card { min-width: 0; }
+.project-card-info h2 { overflow-wrap: break-word; hyphens: auto; }
+@media (max-width: 600px) { .project-grid { grid-template-columns: minmax(0, 1fr); } }
+
+
+/* ---- home intro links: same dotted underline and lilac swell as project-page links (scoped; other home links unchanged) ---- */
+.home-intro a {
+  text-decoration-style: dotted;
+  text-decoration-thickness: 2px;
+  text-decoration-color: var(--color-accent);
+}
+.home-intro a:hover {
+  background: var(--link-hover-bg);
+  color: var(--link-hover-text) !important;
+  border-radius: 999px;
+  animation: link-swell 0.3s ease-out forwards;
+  position: relative;
+  z-index: 2;
+  margin: 0 -0.3rem;
+}
+
+
+/* About page: full-CV download button */
+.cv-download { text-align: center; margin: 1.5rem 0 0; }
+.cv-download a {
+  display: inline-block;
+  padding: .55rem 1.3rem;
+  border: 1px solid var(--color-accent);
+  border-radius: 999px;
+  text-decoration: none;
+}
+.cv-download a:hover { background: var(--link-hover-bg); color: var(--link-hover-text); }
+
+/* ---- FONTS (enforced site-wide): titles and the nav are Necto Mono; Anthony appears ONLY on hover of titles that are links
+   (project list titles, carousel slides, home-diagram cluster titles, writing titles, headings inside links). Not for plain titles. ---- */
+h1, h2, h3,
+.list-title, .writing-title,
+.carousel-caption h2,
+.cluster-label-title,
+.project-card-info h2,
+nav a, #mobile-nav-overlay a {
+  font-family: 'Necto Mono', monospace;
+  font-style: normal;
+}
+.carousel-slide:hover h2,
+a:hover > h1, a:hover > h2, a:hover > h3,
+.project-card-info a:hover h2,
+.writing-title a:hover {
+  font-family: 'Anthony', 'Necto Mono', monospace;
+}
+
+/* nav: all caps */
+nav a, #mobile-nav-overlay a { text-transform: uppercase; }
+
+/* home visual (the project diagram): its titles are always Necto Mono, never Anthony */
+.cluster-item .cluster-label-title,
+.cluster-item:hover .cluster-label-title {
+  font-family: 'Necto Mono', monospace;
+}
+
+/* project list: the year sits on its own line under the title */
+.project-card-info .year { display: block; }
+
+/* ===== slideshow arrows: the circle animation is unchanged; only the white arrow is replaced by a CSS-drawn chevron
+   placed at the exact centre of that circle (a font glyph's spacing differs from font to font, so it never centred well) ===== */
+.content-prev, .content-next,
+.content-prev:hover, .content-next:hover {
+  color: transparent !important;          /* hide the text glyph (keeps the box and the click area) */
+  text-shadow: none !important;
+}
+.content-prev::after, .content-next::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  width: 0.6rem; height: 0.6rem;
+  box-sizing: border-box;
+  border: 0 solid #fff;
+  border-top-width: 4px; border-right-width: 4px;
+  pointer-events: none;
+  -webkit-filter: drop-shadow(0 0 0.35rem rgba(119,56,114,1)) drop-shadow(0 0 0.8rem rgba(119,56,114,1));
+  filter: drop-shadow(0 0 0.35rem rgba(119,56,114,1)) drop-shadow(0 0 0.8rem rgba(119,56,114,1));
+}
+/* same anchor point as the circle (.content-prev::before), then nudge so the visible chevron, not its box, is centred */
+.content-prev::after { left: calc(0.6rem + 0.38em); transform: translate(calc(-50% + 0.2rem), -50%) rotate(-135deg); }
+.content-next::after { right: calc(0.6rem + 0.38em); transform: translate(calc(50% - 0.245rem), -50%) rotate(45deg); }
+
+
+/* project list filters: methods / themes groups with live counts */
+.tag-groups { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1rem; }
+.tag-group { display: flex; align-items: baseline; gap: 1rem; }
+.tag-group-label { flex: 0 0 5.5rem; font-size: var(--font-size-xs, 0.75em); letter-spacing: 0.08em; opacity: 0.6; }
+.tag-group .tab-labels { margin: 0; }
+.tag-count { font-variant-numeric: tabular-nums; opacity: 0.55; margin-left: 0.25em; }
+.tag-btn.active .tag-count { opacity: 0.8; }
+.tag-btn.empty, .tag-btn:disabled { opacity: 0.35; cursor: default; pointer-events: none; }
+@media (max-width: 700px) {
+  .tag-group { flex-direction: column; gap: 0.3rem; }
+}
+
+/* the filter header is taller now (two groups), so the grid starts lower */
+.project-grid { margin-top: 22rem; }
+@media (max-width: 1100px) { .project-grid { margin-top: 24rem; } }
+@media (max-width: 700px)  { .project-grid { margin-top: 30rem; } }
+
+/* mobile: filters collapse behind a toggle */
+.tag-toggle { display: none; }
+@media (max-width: 700px) {
+  .tag-toggle {
+    display: inline-flex; align-items: center; gap: 0.5rem; align-self: flex-start; margin-top: 0.8rem;
+    background: none; border: 1px solid var(--color-text); border-radius: 2rem; padding: 0.2rem 1rem;
+    font: inherit; font-size: var(--font-size-xs, 0.75em); letter-spacing: 0.08em; color: inherit; cursor: pointer;
+  }
+  .tag-toggle .tag-toggle-count { opacity: 0.6; }
+  .tag-groups { display: none; }
+  .tag-groups.open { display: flex; }
+  .project-grid { margin-top: 12rem; }
+  .tag-groups.open ~ * { }
 }

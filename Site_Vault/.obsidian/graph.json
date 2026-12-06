@@ -1,22 +1,100 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": true,
-  "colorGroups": [],
+  "colorGroups": [
+    {
+      "query": "tag:#conference  ",
+      "color": {
+        "a": 1,
+        "rgb": 14048348
+      }
+    },
+    {
+      "query": "tag:#WIP  ",
+      "color": {
+        "a": 1,
+        "rgb": 16227070
+      }
+    },
+    {
+      "query": "[\"layout\":about.njk] file:\"-col\"",
+      "color": {
+        "a": 1,
+        "rgb": 9040030
+      }
+    },
+    {
+      "query": "[\"layout\":writing.njk]",
+      "color": {
+        "a": 1,
+        "rgb": 6084188
+      }
+    },
+    {
+      "query": "[\"layout\":projects.njk]",
+      "color": {
+        "a": 1,
+        "rgb": 6084269
+      }
+    },
+    {
+      "query": "tag:#TEMPLATE",
+      "color": {
+        "a": 1,
+        "rgb": 6053078
+      }
+    },
+    {
+      "query": "tag:#phd",
+      "color": {
+        "a": 1,
+        "rgb": 16724787
+      }
+    },
+    {
+      "query": "tag:#research",
+      "color": {
+        "a": 1,
+        "rgb": 12386304
+      }
+    },
+    {
+      "query": "tag:#PRACTITIONER ",
+      "color": {
+        "a": 1,
+        "rgb": 14069084
+      }
+    },
+    {
+      "query": "tag:#CONCEPT  ",
+      "color": {
+        "a": 1,
+        "rgb": 16737894
+      }
+    },
+    {
+      "query": "tag:#admin",
+      "color": {
+        "a": 1,
+        "rgb": 6053078
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
-  "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1,
-  "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
-  "linkStrength": 1,
-  "linkDistance": 250,
-  "scale": 0.3628873693012117,
+  "textFadeMultiplier": -2.7,
+  "nodeSizeMultiplier": 2.82009756097561,
+  "lineSizeMultiplier": 0.433678048780488,
+  "collapse-forces": false,
+  "centerStrength": 0,
+  "repelStrength": 13.4700540761147,
+  "linkStrength": 0.419317073170732,
+  "linkDistance": 336,
+  "scale": 0.018863477903053975,
   "close": true
 }

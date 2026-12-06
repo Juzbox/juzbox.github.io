@@ -9,7 +9,7 @@ year: "2025"
 link: https://www.chalmers.se/api/media/?url=https://cms.www.chalmers.se/Media/xvvgxsiy/chalmers-aesop-the-dynamics-of-panarchy-2025-book-of-abstracts.pdf?
 tags:
 headerimage: /assets/img/1764420719842.jpg
-Order: "14"
+order: "14"
 ---
 
 

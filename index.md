@@ -11,14 +11,14 @@ layout: layouts/home.njk
   <h1>DESIGN RESEARCHER<br>
 & DIGITAL ARTIST</h1>
 
-I'm a design practitioner with over ten years of experience, currently based in Gothenburg, Sweden. My practice spans [design consulting](/projects/?tag=designresearch), [artistic production](/projects/?tag=gamingculture), and [design education](/teaching/). 
+<div class="home-intro">
+<p>I'm interested in the digital systems that shape everyday life, from city models to platforms to the apps we depend on, and in who gets a say in how they're built.</p>
 <div class="meta-divider"></div>
-Through each of these, I use design to foster collaborative sensemaking and curiosity, treating every project as an opportunity to reflect on how we shape, and are shaped by, the world around us.  
+<p> Trained in UX and user research, and drawn to participatory and speculative design, I work with communities, organizations and institutions to open those systems up: researching what people actually need, prototyping alternatives together, and making room for futures that are more caring, plural and shared.</p>
 <div class="meta-divider"></div>
- 
+<p>For over ten years, in India, the US, Sweden, France and the Netherlands, this has meant <a href="/projects/?tag=designresearch">design research and consulting</a>, <a href="/projects/?tag=gamingculture">artistic production</a> and <a href="/teaching/">teaching</a>.</p>
 
-In 2022, I co-founded [WHAT A MESS](https://whatamess.city/), with Pedro Gil Farias, an artistic duo where we interrogate the representation of urban spaces in video games and other digital mediums.
-
+</div>
 
 <p></p>
 

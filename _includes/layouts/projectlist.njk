@@ -4,8 +4,16 @@ bodyClass: page-projects
 ---
 <div class="list-header">
   <h1 class="list-title">{{ title }}</h1>
-  <div class="tab-labels" id="tab-labels">
-    <button class="tag-btn active" data-tag="all">All</button>
+  <button class="tag-toggle" id="tag-toggle" type="button" aria-expanded="false">FILTERS <span class="tag-toggle-count" id="tag-toggle-count"></span></button>
+  <div class="tag-groups" id="tag-groups">
+    <div class="tag-group">
+      <span class="tag-group-label">METHODS</span>
+      <div class="tab-labels" id="group-methods"></div>
+    </div>
+    <div class="tag-group">
+      <span class="tag-group-label">THEMES</span>
+      <div class="tab-labels" id="group-themes"></div>
+    </div>
   </div>
 </div>
 
@@ -27,62 +35,76 @@ bodyClass: page-projects
 
 <script>
   // ============================================
-  // TAG FILTERING
+  // TAG FILTERING: two groups (methods / themes). Pick at most one in each; a project must match every pick.
+  // Each pill shows how many projects you would get if you chose it (given the other group's pick).
   // ============================================
-  const skipTags = ['projects', 'work', 'selected', 'spotlight'];
-  const cards = document.querySelectorAll('.project-card');
-  const labelsContainer = document.getElementById('tab-labels');
+  const METHODS = [
+    ['designresearch', 'DESIGN RESEARCH'], ['uxdesign', 'UX DESIGN'], ['worldbuilding', 'WORLDBUILDING'],
+    ['participatorydesign', 'PARTICIPATORY DESIGN'], ['digitalfabrication', 'DIGITAL FABRICATION'],
+    ['creativecoding', 'CREATIVE CODING']
+  ];
+  const THEMES = [
+    ['urbanfutures', 'URBAN FUTURES'], ['gamingculture', 'GAMING CULTURE'],
+    ['digitalinfrastructures', 'DIGITAL INFRASTRUCTURES'], ['opensource', 'OPEN SOURCE']
+  ];
+  const cards = Array.from(document.querySelectorAll('.project-card'));
+  const cardTags = cards.map(c => c.dataset.tags.split(',').map(t => t.trim()));
+  const sel = { methods: null, themes: null };
+  const buttons = [];
 
-  const allTags = new Set();
-  cards.forEach(card => {
-    card.dataset.tags.split(',').forEach(tag => {
-      if (!skipTags.includes(tag.trim())) allTags.add(tag.trim());
-    });
-  });
-
-  allTags.forEach(tag => {
-    const btn = document.createElement('button');
-    btn.className = 'tag-btn';
-    btn.dataset.tag = tag;
-    
- const tagFormatMap = {
-      'gamingculture': 'GAMING CULTURE',
-      'uxdesign': 'UX DESIGN',
-      'designresearch': 'DESIGN RESEARCH',
-      'urbanfutures': 'URBAN FUTURES',
-      'worldbuilding': 'WORLDBUILDING',
-      'participatorydesign': 'PARTICIPATORY DESIGN',
-    };
-    btn.textContent = tagFormatMap[tag] || tag.toUpperCase();
-    
-    labelsContainer.appendChild(btn);
-  });
-
-  document.querySelectorAll('.tag-btn').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.tag-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const tag = btn.dataset.tag;
-      cards.forEach(card => {
-        const tags = card.dataset.tags.split(',').map(t => t.trim());
-        card.style.display = (tag === 'all' || tags.includes(tag)) ? 'flex' : 'none';
+  function build(list, group, containerId) {
+    const box = document.getElementById(containerId);
+    list.forEach(([tag, label]) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'tag-btn';
+      btn.dataset.tag = tag; btn.dataset.group = group;
+      btn.innerHTML = label + ' <span class="tag-count"></span>';
+      btn.addEventListener('click', () => {
+        sel[group] = (sel[group] === tag) ? null : tag;
+        render();
       });
+      box.appendChild(btn); buttons.push(btn);
     });
-  });
-
-  const params = new URLSearchParams(window.location.search);
-  const preselected = params.get('tag');
-  if (preselected) {
-    cards.forEach(card => {
-      const tags = card.dataset.tags.split(',').map(t => t.trim());
-      card.style.display = tags.includes(preselected) ? 'flex' : 'none';
-    });
-    setTimeout(() => {
-      document.querySelectorAll('.tag-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.tag === preselected);
-      });
-    }, 0);
   }
+  build(METHODS, 'methods', 'group-methods');
+  build(THEMES, 'themes', 'group-themes');
+  const toggle = document.getElementById('tag-toggle'), groupsEl = document.getElementById('tag-groups');
+  toggle.addEventListener('click', () => {
+    const open = groupsEl.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open);
+  });
+
+  function matches(i, m, th) {
+    const tags = cardTags[i];
+    return (!m || tags.includes(m)) && (!th || tags.includes(th));
+  }
+  function render() {
+    let shown = 0;
+    cards.forEach((card, i) => {
+      const ok = matches(i, sel.methods, sel.themes);
+      card.style.display = ok ? 'flex' : 'none';
+      if (ok) shown++;
+    });
+    buttons.forEach(btn => {
+      const g = btn.dataset.group, tag = btn.dataset.tag;
+      const m = g === 'methods' ? tag : sel.methods, th = g === 'themes' ? tag : sel.themes;
+      let n = 0; cards.forEach((c, i) => { if (matches(i, m, th)) n++; });
+      btn.querySelector('.tag-count').textContent = n;
+      btn.classList.toggle('active', sel[g] === tag);
+      btn.classList.toggle('empty', n === 0 && sel[g] !== tag);
+      btn.disabled = (n === 0 && sel[g] !== tag);
+    });
+    const n = (sel.methods ? 1 : 0) + (sel.themes ? 1 : 0);
+    document.getElementById('tag-toggle-count').textContent = n ? '(' + n + ')' : '';
+  }
+
+  const preselected = new URLSearchParams(window.location.search).get('tag');
+  if (preselected) {
+    if (METHODS.some(([t]) => t === preselected)) sel.methods = preselected;
+    else if (THEMES.some(([t]) => t === preselected)) sel.themes = preselected;
+  }
+  render();
 
   // ============================================
   // BLOB SHAPES

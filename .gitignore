@@ -1,2 +1,8 @@
 node_modules/
 _site/
+Site_Vault/Personal/
+
+_preview/
+_test_site/
+Claude outputs/
+**/desktop.ini

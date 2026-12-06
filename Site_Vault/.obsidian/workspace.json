@@ -1,42 +1,101 @@
 {
   "main": {
-    "id": "56ea91fa73ee94ba",
+    "id": "5324373015726ba8",
     "type": "split",
     "children": [
       {
-        "id": "3ce2ef6253768960",
+        "id": "4509724f8bf84da7",
         "type": "tabs",
+        "dimension": 82.49385749385749,
         "children": [
           {
-            "id": "84ffc659a0050314",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "projects/DOSSIERS CIBLES.md",
-                "mode": "source",
-                "source": true
-              },
-              "icon": "lucide-file",
-              "title": "DOSSIERS CIBLES"
-            }
-          },
-          {
-            "id": "c6220ef4923b22e9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "projects/COUNTER-TWINNING IN GOTHENBURG.md",
+                "file": "Personal/ADMIN/Website_Hub.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "COUNTER-TWINNING IN GOTHENBURG"
+              "title": "Website_Hub"
+            }
+          },
+          {
+            "id": "912424b93475e453",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "projects/BANLIEUE DU TURFU.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "BANLIEUE DU TURFU"
+            }
+          },
+          {
+            "id": "e4c19156d523144e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "projects/ROTTERDAM MOBILITY INTERVENTION STRATEGY.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ROTTERDAM MOBILITY INTERVENTION STRATEGY"
+            }
+          },
+          {
+            "id": "f85880d944d4ec84",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "projects/IKWOON.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "IKWOON"
+            }
+          },
+          {
+            "id": "308c7877516f1e94",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "projects/CONVIVIAL URBAN FUTURES.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "CONVIVIAL URBAN FUTURES"
             }
           }
-        ],
-        "currentTab": 1
+        ]
+      },
+      {
+        "id": "31f23f68f967f502",
+        "type": "tabs",
+        "dimension": 17.506142506142506,
+        "children": [
+          {
+            "id": "b14d01857c1cff72",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -95,7 +154,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 396.5
+    "width": 248.5
   },
   "right": {
     "id": "5c35874c6c4bc424",
@@ -111,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "writing/COUNTER-TWINNING IN GOTHENBURG.md",
+                "file": "Personal/ADMIN/Website_Hub.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -121,7 +180,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for COUNTER-TWINNING IN GOTHENBURG"
+              "title": "Backlinks"
             }
           },
           {
@@ -181,8 +240,21 @@
               "icon": "lucide-list",
               "title": "Outline of COUNTER-TWINNING IN GOTHENBURG"
             }
+          },
+          {
+            "id": "b831fcfc12fb823c",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "OSINT research project.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -191,57 +263,71 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "templater-obsidian:Templater": false,
+      "homepage:Open homepage": false,
+      "full-calendar-remastered:Open Full Calendar": false,
+      "full-calendar-remastered:FCR Command": false,
+      "full-calendar-remastered:Open calendar agent": false
     }
   },
-  "active": "c6220ef4923b22e9",
+  "active": "b14d01857c1cff72",
   "lastOpenFiles": [
-    "projects/DOSSIERS CIBLES.md",
-    "projects/WHATEVER COMES NEXT.md",
-    "projects/VISION MEDIATION SIMULATOR.md",
-    "projects/THE TURFU PLAYBOOK.md",
-    "projects/STRENGTHENING LOCAL FOOD SYSTEMS.md",
-    "projects/SOME PRECIOUS.md",
-    "projects/LIFE WITH LIMITED ENERGY.md",
-    "projects/LA CITÉ DE L’IMAGE ET DU VIVANT.md",
-    "projects/IKWOON.md",
-    "projects/COUNTER-TWINNING IN GOTHENBURG.md",
-    "projects/CONVIVIAL URBAN FUTURES.md",
+    "Personal/ADMIN/Website_Hub.md",
     "about.md",
-    "writing/HOW CAN GAMING CULTURE CHALLENGE SOCIAL DESIGN AND HOME RENOVATION.md",
-    "Images/03_SIMULATION_ONGOING (HOVER EFFECTS).png",
-    "Images/02_SIMULATION_START.png",
-    "Images/T3_UiMockups-01.png",
-    "Images/Simulator_screen.png",
-    "Images/Simulator_screen 2.png",
-    "Images/Simulator_screen 1.png",
-    "Images/Screenshot 2026-07-09 143310.png",
-    "Images/Screenshot 2026-07-09 143024.png",
-    "Images/AI city - Frame 9 1.png",
-    "Images/04_CONCLUSION.png",
-    "Images/WorkshopReport_AT_V2.pdf",
-    "writing/Fraying2.md",
-    "writing/AESOP.md",
-    "writing/Visualizing cultural values in urban planning - a preparatory framework for their integration in digital twins.md",
-    "writing/COUNTER-TWINNING IN GOTHENBURG.md",
-    "writing/MourningaStranger.md",
-    "writing/WAM.md",
-    "writing/Fraying3.md",
-    "writing/fraying1.md",
-    "writing/A Journey Through HEL.md",
-    "writing/Agorajam.md",
-    "writing/Hype.md",
-    "writing/Automation.md",
-    "writing/papyrusgo.md",
-    "writing/WAM",
-    "columns",
-    "WorkshopReport_AT_V2.pdf",
-    "Images"
+    "projects/BANLIEUE DU TURFU.md",
+    "Images/_originals/20250325_131723.jpg",
+    "Images/_originals/20250221_151751.jpg",
+    "Images/_originals/20250116_155756.jpg",
+    "Images/_originals/20241211_102805.jpg",
+    "Images/_originals/20241211_102605.jpg",
+    "Images/_originals/20241122_082008.jpg",
+    "Images/_originals/20241122_065146.jpg",
+    "Images/_originals/20241121_095412.jpg",
+    "Images/_originals/20241118_202846.jpg",
+    "Images/_originals/20241105_075026.jpg",
+    "Images/_originals",
+    "projects/DOSSIERS CIBLES.md",
+    "projects/CONVIVIAL URBAN FUTURES.md",
+    "projects/DIGITAL BUNKERS.md",
+    "projects/ROTTERDAM MOBILITY INTERVENTION STRATEGY.md",
+    "projects/EV TRUCK SERVICES.md",
+    "projects/CYBERLOCAL DREAMS.md",
+    "projects/HCD FOR FINANCIAL INCLUSION.md",
+    "projects/PURPOSEFUL COLLABORATION.md",
+    "projects/AS THE CITY WHISPERS.md",
+    "projects/IKWOON.md",
+    "projects/STRENGTHENING LOCAL FOOD SYSTEMS.md",
+    "projects/WHATEVER COMES NEXT.md",
+    "projects/LA CITÉ DE L’IMAGE ET DU VIVANT.md",
+    "projects/CYBERLOCAL PLAYBOOK.md",
+    "projects/THE TURFU PLAYBOOK.md",
+    "projects/LAGARES DO ALVARÁ.md",
+    "projects/COUNTER-TWINNING IN GOTHENBURG.md",
+    "Personal/ADMIN/Website_Projects.base",
+    "Personal/ADMIN/Dashboard.md",
+    "projects/PIJOON.md",
+    "projects/TURFU PLAYBOOK.md",
+    "Personal/WIPs/Singing Forest.md",
+    "Personal/People/Nadav Joffe.md",
+    "Personal/Practitioners/INDEX.md",
+    "Personal/Research/Discourses/sedxxMN64",
+    "projects/sedYrJ5Ph",
+    "Personal/Practitioners/sedQ4muIC",
+    "projects/sedaZlXPp",
+    "Personal/People/seda7Jres",
+    "projects/ZZ",
+    "projects/projects.11tydata.js",
+    "projects/sedmJQQjF",
+    "Personal/WIPs/Counter-twinning.canvas"
   ]
 }
